@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="An evidence-first, partial quantum-readiness scan of an Azure AI platform, with coverage gaps and unverified findings reported explicitly."
+    >
+    <meta name="theme-color" content="#0E0E11">
+    <title>Quantum Readiness Scan | VKDesignLabs</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+    <meta property="og:image" content="https://vkdesignlabs.com/assets/og-image.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="../assets/brand-tokens.css">
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <nav class="nav wrap" aria-label="Main navigation">
+        <a class="wordmark" href="../index.html#home" aria-label="VKDesignLabs home"><img src="../assets/vk-lockup.svg" alt=""></a>
+        <div class="nav-links">
+          <a href="../index.html#approach">Approach</a>
+          <a href="index.html" aria-current="page">Case studies</a>
+          <a href="../index.html#insights">Insights</a>
+          <a href="../index.html#about">About</a>
+        </div>
+        <a class="nav-cta" href="../index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="case-hero" aria-labelledby="case-title">
+        <div class="wrap case-hero-grid">
+          <div>
+            <p class="case-breadcrumb"><a href="index.html">CASE STUDIES</a> / CYBERSECURITY &amp; CLOUD</p>
+            <p class="eyebrow">Self-initiated R&amp;D · Partial pilot scan</p>
+            <h1 id="case-title">A quantum-readiness scan that reports “not scanned” instead of “safe”.</h1>
+            <p class="case-dek">
+              An evidence-first method for finding where an AI platform actually uses
+              cryptography. Built and partially piloted on Kinetic Core, VKDesignLabs' own
+              Azure reference platform; every asset needs a human verdict and every gap stays visible.
+            </p>
+          </div>
+          <aside class="case-keyfig" aria-label="Scanner and manual-review finding">
+            <div class="value"><span>0 → 1</span></div>
+            <p>The scanner recognized zero cryptographic assets across 81 source files; manual review found one use it missed.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="case-facts" aria-label="Pilot scan at a glance">
+        <dl class="wrap case-facts-grid">
+          <div class="case-fact"><dt>PLATFORM</dt><dd>Kinetic Core, VKDesignLabs reference platform</dd></div>
+          <div class="case-fact"><dt>ENVIRONMENT</dt><dd>Azure pilot environment</dd></div>
+          <div class="case-fact"><dt>ROLE</dt><dd>Method designer and scan lead</dd></div>
+          <div class="case-fact"><dt>ORIGIN</dt><dd>Self-initiated VKDesignLabs R&amp;D</dd></div>
+          <div class="case-fact"><dt>TIMING</dt><dd>November 2026</dd></div>
+          <div class="case-fact"><dt>STATUS</dt><dd>Partial coverage; no readiness rating</dd></div>
+        </dl>
+      </section>
+
+      <div class="wrap case-content">
+        <section class="case-section" aria-labelledby="situation-title">
+          <p class="case-section-label">01 / Situation</p>
+          <div class="case-copy">
+            <h2 id="situation-title">You cannot plan a cryptographic migration without knowing what is there.</h2>
+            <p>
+              Cryptography can appear in application code, dependencies, container images,
+              managed cloud services, keys, certificates, and network endpoints. A single
+              scanner or package list cannot establish how complete that inventory is.
+            </p>
+            <p>
+              The scan method was designed to preserve a denominator: report what was scanned,
+              what was only partially checked, and what was not verified or not scanned.
+              “Not observed” never becomes “absent.”
+            </p>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="approach-title">
+          <p class="case-section-label">02 / Approach</p>
+          <div>
+            <h2 id="approach-title">Five evidence stages, with human review gating every count.</h2>
+            <ol class="case-flow" aria-label="Quantum readiness scan stages">
+              <li><strong>Collect</strong><span>Code scan, SBOMs, and read-only cloud inventory.</span></li>
+              <li><strong>Merge</strong><span>Enrich a CBOM and retain provenance for each lead.</span></li>
+              <li><strong>Triage</strong><span>Screen redacted metadata; fail closed if policy is unmet.</span></li>
+              <li class="gate"><strong>Review</strong><span>A human records a verdict before any item counts.</span></li>
+              <li class="money"><strong>Publish</strong><span>Aggregate only after an owner approves the draft.</span></li>
+            </ol>
+            <p class="case-governance">
+              <strong>Privacy and safety boundary:</strong> the scan is read-only. Asset names,
+              paths, and code snippets remain private; the public output contains aggregates
+              only after sign-off.
+            </p>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="coverage-title">
+          <p class="case-section-label">03 / Coverage</p>
+          <div class="case-copy">
+            <h2 id="coverage-title">Partial coverage is a result, not a clean bill of health.</h2>
+            <ul class="case-principles" aria-label="Coverage status">
+              <li><strong>Code and libraries · Partial</strong><span>Full human review and a seeded completeness test remain needed.</span></li>
+              <li><strong>Container images · Partial</strong><span>Deployment status of each image needs confirmation.</span></li>
+              <li><strong>Cloud configuration · Partial</strong><span>12 pilot resources were reviewed read-only; production scope remains to confirm.</span></li>
+              <li><strong>Keys and certificates · Not verified</strong><span>Requires a fresh metadata read through approved access.</span></li>
+              <li><strong>Endpoint TLS · Not scanned</strong><span>Requires an approved, isolated test endpoint.</span></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="outcomes-title">
+          <p class="case-section-label">04 / Pilot evidence</p>
+          <div>
+            <h2 id="outcomes-title">The evidence supports a partial baseline—not a readiness verdict.</h2>
+            <div class="case-metrics">
+              <article class="case-metric"><div class="value">1</div><h3>Use the scanner missed</h3><p>Manual review found SHA-256 used for internal identifiers; it is not a quantum-vulnerable algorithm.</p></article>
+              <article class="case-metric"><div class="value">3</div><h3>Inventories kept separate</h3><p>Repository and two image SBOM counts are not added together as cryptographic use.</p></article>
+              <article class="case-metric"><div class="value">6</div><h3>Candidate leads, not findings</h3><p>Each matched crypto-library candidate still needs evidence of actual use.</p></article>
+              <article class="case-metric"><div class="value">27</div><h3>Pipeline tests passing</h3><p>Merge, triage, review, and publication tests on synthetic fixtures.</p></article>
+            </div>
+            <p class="case-footnote">
+              The pipeline has not processed a full live inventory. It did not conclude that
+              the platform is quantum-ready or not ready. No post-quantum performance results
+              are claimed.
+            </p>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="principle-title">
+          <p class="case-section-label">05 / Principle</p>
+          <div class="case-callout">
+            <p id="principle-title">
+              The hard part of quantum readiness is not the algorithms.
+              <strong>It is the denominator.</strong>
+            </p>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="technical-title">
+          <p class="case-section-label">06 / Next evidence</p>
+          <div>
+            <h2 id="technical-title">Close coverage gaps before making a migration recommendation.</h2>
+            <details class="case-details">
+              <summary>View planned validation steps</summary>
+              <div class="case-detail-content">
+                <div><h3>Complete inventory review</h3><p>Finish human review, verify image deployment status, and request approved key-store metadata.</p></div>
+                <div><h3>Controlled endpoint test</h3><p>Use an approved, isolated endpoint to assess TLS inventory.</p></div>
+                <div><h3>Post-quantum benchmark</h3><p>Run a planned isolated benchmark with at least 1,000 handshakes per key-exchange group, including hybrid ML-KEM.</p></div>
+                <div><h3>Measure before reporting</h3><p>Capture latency, bytes on wire, CPU, memory, and fallback behavior; no benchmark results exist yet.</p></div>
+              </div>
+            </details>
+          </div>
+        </section>
+      </div>
+
+      <section class="case-cta" aria-labelledby="case-cta-title">
+        <div class="wrap case-cta-content">
+          <div><h2 id="case-cta-title">Need an evidence-backed view of cryptographic exposure?</h2><p>Start with a scoped inventory that makes coverage gaps explicit.</p></div>
+          <a class="button" href="../index.html#contact">Discuss a readiness scan</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="case-footer"><div class="wrap case-footer-content"><a class="wordmark" href="../index.html#home" aria-label="VKDesignLabs home"><img src="../assets/vk-lockup.svg" alt=""></a><a href="index.html">Back to all case studies</a></div></footer>
+  </body>
+</html>

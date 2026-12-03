@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="A defense MRO reliability-engine pilot that senses and diagnoses asset signals, drafts cited maintenance records, and requires engineer approval."
+    >
+    <meta name="theme-color" content="#0E0E11">
+    <title>Defense MRO Reliability Engine | VKDesignLabs</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+    <meta property="og:image" content="https://vkdesignlabs.com/assets/og-image.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="../assets/brand-tokens.css">
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <nav class="nav wrap" aria-label="Main navigation">
+        <a class="wordmark" href="../index.html#home" aria-label="VKDesignLabs home"><img src="../assets/vk-lockup.svg" alt=""></a>
+        <div class="nav-links">
+          <a href="../index.html#approach">Approach</a>
+          <a href="index.html" aria-current="page">Case studies</a>
+          <a href="../index.html#insights">Insights</a>
+          <a href="../index.html#about">About</a>
+        </div>
+        <a class="nav-cta" href="../index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="case-hero" aria-labelledby="case-title">
+        <div class="wrap case-hero-grid">
+          <div>
+            <p class="case-breadcrumb"><a href="index.html">CASE STUDIES</a> / AEROSPACE &amp; DEFENSE</p>
+            <p class="eyebrow">Reliability engineering · Pilot</p>
+            <h1 id="case-title">A closed reliability loop where an engineer still signs every action.</h1>
+            <p class="case-dek">
+              A reliability engine for a major defense MRO organization that watches asset
+              telemetry, diagnoses faults, finds qualified substitute parts, and drafts change
+              records—then stops for a human engineer's approval.
+            </p>
+          </div>
+          <aside class="case-keyfig" aria-label="Human approval control">
+            <div class="value"><span>0</span></div>
+            <p>Routes can approve actions on their own. The test suite enforces a human sign-off at the end of every path.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="case-facts" aria-label="Pilot at a glance">
+        <dl class="wrap case-facts-grid">
+          <div class="case-fact"><dt>CLIENT</dt><dd>Major defense MRO organization, anonymized</dd></div>
+          <div class="case-fact"><dt>SECTOR</dt><dd>Aerospace &amp; defense sustainment</dd></div>
+          <div class="case-fact"><dt>STATUS</dt><dd>Pilot demonstration</dd></div>
+          <div class="case-fact"><dt>ROLE</dt><dd>Architect and builder</dd></div>
+          <div class="case-fact"><dt>DELIVERED BY</dt><dd>VKDesignLabs</dd></div>
+          <div class="case-fact"><dt>DATA BOUNDARY</dt><dd>Synthetic scenarios; real integration pending</dd></div>
+        </dl>
+      </section>
+
+      <div class="wrap case-content">
+        <section class="case-section" aria-labelledby="situation-title">
+          <p class="case-section-label">01 / Situation</p>
+          <div class="case-copy">
+            <h2 id="situation-title">Maintenance decisions span systems, documents, and asset history.</h2>
+            <p class="lead">
+              Diagnosing a discrepancy can require technicians to cross-reference telemetry,
+              technical manuals, service bulletins, and as-maintained parts records.
+            </p>
+            <p>
+              The pilot explored a way to continuously sense condition signals, assemble
+              evidence, and prepare a cited maintenance recommendation without bypassing
+              qualified engineering review.
+            </p>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="approach-title">
+          <p class="case-section-label">02 / Approach</p>
+          <div>
+            <h2 id="approach-title">Sense, diagnose, and sustain on one governed backend.</h2>
+            <ol class="case-flow" aria-label="Reliability workflow">
+              <li><strong>Ingest</strong><span>Read vibration, temperature, oil, and electrical signals.</span></li>
+              <li><strong>Behavioral twin</strong><span>Compare each serialized asset with its own baseline.</span></li>
+              <li><strong>Anomaly score</strong><span>Rank severity and contributing channels.</span></li>
+              <li><strong>Prognosis</strong><span>Draft failure mode and remaining-life estimates with citations.</span></li>
+              <li><strong>Route</strong><span>Choose diagnose, sustain, or monitor from inspectable policy.</span></li>
+              <li><strong>Draft record</strong><span>Prepare a cited repair plan or qualified part alternative.</span></li>
+              <li class="gate"><strong>Engineer sign-off</strong><span>Human approval for every change request or order.</span></li>
+            </ol>
+            <p class="case-governance">
+              <strong>Approval boundary:</strong> automated tests assert that no route can bypass
+              the engineer gate. Recommendations link back to source manuals, directives,
+              bulletins, or vendor specifications.
+            </p>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="outcomes-title">
+          <p class="case-section-label">03 / Pilot evidence</p>
+          <div>
+            <h2 id="outcomes-title">The workflow and its safety boundary are testable.</h2>
+            <div class="case-metrics">
+              <article class="case-metric"><div class="value">3</div><h3>Connected acts</h3><p>Sense, Diagnose, and Sustain on one backend.</p></article>
+              <article class="case-metric"><div class="value">57 / 57</div><h3>Automated tests passing</h3><p>Adapters, agent flows, API routes, and the no-bypass assertion.</p></article>
+              <article class="case-metric"><div class="value">2 axes</div><h3>Swappable integration seams</h3><p>System of record and live telemetry, each with a working mock.</p></article>
+              <article class="case-metric"><div class="value">0</div><h3>Auto-approval rules</h3><p>Every recommendation carries a human-approval requirement.</p></article>
+            </div>
+            <p class="case-footnote">
+              Walkthrough timings and the illustrated long-lead-time part substitution use
+              synthetic data and paced playback. They demonstrate workflow behavior, not
+              operational cycle-time gains. Real PLM and fleet-telemetry integrations remain
+              pending.
+            </p>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="principle-title">
+          <p class="case-section-label">04 / Principle</p>
+          <div class="case-callout">
+            <p id="principle-title">
+              Build the reasoning behind clean integration seams, then let
+              <strong>engineers own the action.</strong>
+            </p>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="technical-title">
+          <p class="case-section-label">05 / Technical notes</p>
+          <div>
+            <h2 id="technical-title">Adapters keep the reasoning separate from client systems.</h2>
+            <details class="case-details">
+              <summary>View pilot architecture</summary>
+              <div class="case-detail-content">
+                <div><h3>Agent service</h3><p>Python agents behind a FastAPI service, with a shared interface across Sense, Diagnose, and Sustain.</p></div>
+                <div><h3>Reasoning and evidence</h3><p>Failure-mode, remaining-life, photo-inspection, and part-fit assessments are drafts with citations; simulated responses are labelled.</p></div>
+                <div><h3>Integration adapters</h3><p>Separate adapters for the system of record and telemetry. Mock interfaces support pilot validation without production credentials.</p></div>
+                <div><h3>Approval and policy</h3><p>Inspectable routing policy, audit lineage, and a human-only approval for each change record.</p></div>
+              </div>
+            </details>
+          </div>
+        </section>
+      </div>
+
+      <section class="case-cta" aria-labelledby="case-cta-title">
+        <div class="wrap case-cta-content">
+          <div><h2 id="case-cta-title">Maintenance findings your engineers need to validate faster?</h2><p>Discuss where agents can sense, diagnose, and draft—and where engineers must sign.</p></div>
+          <a class="button" href="../index.html#contact">Discuss a reliability challenge</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="case-footer"><div class="wrap case-footer-content"><a class="wordmark" href="../index.html#home" aria-label="VKDesignLabs home"><img src="../assets/vk-lockup.svg" alt=""></a><a href="index.html">Back to all case studies</a></div></footer>
+  </body>
+</html>

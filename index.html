@@ -1,1489 +1,460 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vipul Kumar — Senior AI Data Architect & AI Transformation Leader</title>
-    <meta name="description" content="Senior AI Data Architect and AI Transformation Practice Leader with 25+ years delivering $50M+ programs. Builder of Kinetic Core, VoltLedger, ReSkillio, and RasoiLink.">
-    <script src="https://cdn.tailwindcss.com"></script>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Vipul Kumar — executive AI leadership, architecture, and advisory."
+    >
+    <meta name="theme-color" content="#F7F7F8">
+    <title>Vipul Kumar | Executive AI Leadership &amp; Architecture</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <meta property="og:title" content="Vipul Kumar | Executive AI Leadership &amp; Architecture">
+    <meta property="og:description" content="Executive AI leadership, architecture, and advisory for accountable enterprise AI.">
+    <meta property="og:image" content="https://vkdesignlabs.com/assets/og-image.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --gold:       #c9a03e;
-            --gold-light: #e2bc6a;
-            --gold-dim:   rgba(201,160,62,0.15);
-            --gold-border:rgba(201,160,62,0.25);
-            --navy:       #06090f;
-            --navy-2:     #0d1117;
-            --navy-3:     #111827;
-            --navy-card:  rgba(13,17,23,0.85);
-        }
-
-        * { font-family: 'Inter', sans-serif; }
-        .serif { font-family: 'Playfair Display', serif; }
-
-        /* ── hero gradient ── */
-        @keyframes gradient-shift {
-            0%,100% { background-position: 0% 50%; }
-            50%      { background-position: 100% 50%; }
-        }
-        .hero-bg {
-            background: linear-gradient(-45deg, #06090f, #0d1117, #0a0e1a, #070c14);
-            background-size: 400% 400%;
-            animation: gradient-shift 16s ease infinite;
-        }
-
-        /* ── gold gradient text ── */
-        .gold-text {
-            background: linear-gradient(135deg, #e2bc6a, #c9a03e, #f0d080);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        /* ── subtle grid overlay ── */
-        .grid-overlay {
-            background-image:
-                linear-gradient(rgba(201,160,62,0.04) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(201,160,62,0.04) 1px, transparent 1px);
-            background-size: 70px 70px;
-        }
-
-        /* ── nav ── */
-        .nav-blur {
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            background: rgba(6,9,15,0.90);
-            border-bottom: 1px solid rgba(201,160,62,0.12);
-        }
-
-        /* ── cards ── */
-        .card {
-            background: var(--navy-card);
-            border: 1px solid rgba(201,160,62,0.12);
-            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
-        }
-        .card:hover {
-            transform: translateY(-4px);
-            border-color: rgba(201,160,62,0.35);
-            box-shadow: 0 8px 40px rgba(201,160,62,0.08);
-        }
-
-        /* ── metric chips ── */
-        .chip {
-            background: rgba(201,160,62,0.07);
-            border: 1px solid rgba(201,160,62,0.22);
-            color: #e2bc6a;
-        }
-        .tag {
-            background: rgba(255,255,255,0.04);
-            border: 1px solid rgba(255,255,255,0.10);
-            color: #94a3b8;
-        }
-
-        /* ── timeline ── */
-        .timeline { position: relative; }
-        .timeline::before {
-            content:'';
-            position: absolute;
-            left: 0; top: 0; bottom: 0;
-            width: 1px;
-            background: linear-gradient(to bottom, var(--gold), rgba(201,160,62,0.1));
-        }
-
-        /* ── scroll reveal ── */
-        .reveal {
-            opacity: 0;
-            transform: translateY(24px);
-            transition: opacity 0.65s ease, transform 0.65s ease;
-        }
-        .reveal.visible { opacity:1; transform:translateY(0); }
-
-        /* ── divider ── */
-        .gold-divider {
-            height: 1px;
-            background: linear-gradient(to right, transparent, var(--gold), transparent);
-        }
-
-        @keyframes pulse-dot { 0%,100%{opacity:1} 50%{opacity:.35} }
-        .pulse-dot { animation: pulse-dot 2.5s ease-in-out infinite; }
-
-        /* ── section label ── */
-        .section-label {
-            font-size: 0.7rem;
-            letter-spacing: 0.18em;
-            font-weight: 600;
-            text-transform: uppercase;
-            color: var(--gold);
-        }
-
-        /* global footprint */
-        .global-loc {
-            font-size: 0.8rem;
-            color: #64748b;
-            letter-spacing: 0.01em;
-            padding: 0.2rem 0;
-            transition: color 0.2s;
-        }
-        .global-loc:hover { color: #e2bc6a; }
-        .global-sep {
-            font-size: 0.8rem;
-            color: #1f2937;
-            padding: 0 0.6rem;
-        }
-
-        /* book card special */
-        .book-card {
-            background: linear-gradient(135deg, #0d1117 0%, #110e05 100%);
-            border: 1px solid rgba(201,160,62,0.3);
-        }
-    </style>
-</head>
-<body style="background:#06090f; color:#e2e8f0;" class="antialiased">
-
-<!-- ── NAVIGATION ──────────────────────────────────────────────────────────── -->
-<nav class="fixed top-0 w-full z-50 nav-blur">
-    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-        <a href="#" class="font-black text-xl tracking-tight" style="color:#e2bc6a;">VK<span style="color:#64748b;">.</span></a>
-        <div class="hidden md:flex gap-8 text-sm" style="color:#64748b;">
-            <a href="#projects"   class="hover:text-white transition-colors">Projects</a>
-            <a href="#stack"      class="hover:text-white transition-colors">Stack</a>
-            <a href="#about"      class="hover:text-white transition-colors">About</a>
-            <a href="#experience" class="hover:text-white transition-colors">Experience</a>
-            <a href="#beyond"     class="hover:text-white transition-colors">Beyond Work</a>
-            <a href="#contact"    class="hover:text-white transition-colors">Work With Me</a>
-            <a href="#coaching"   class="hover:text-white transition-colors" style="color:var(--gold);">Mock2Momentum</a>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="assets/brand-tokens.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <nav class="nav wrap" aria-label="Main navigation">
+        <a class="wordmark" href="#home" aria-label="VKDesignLabs home">
+          <img src="assets/vk-lockup.svg" alt="">
+        </a>
+        <div class="nav-links">
+          <a href="#approach">Approach</a>
+          <a href="#work">Work</a>
+          <a href="#insights">Insights</a>
+          <a href="#ventures">Ventures</a>
+          <a href="#about">About</a>
+          <a href="#coaching">Mock2Momentum</a>
         </div>
-        <div class="flex items-center gap-3">
-            <a href="#contact"
-               style="background:var(--gold); color:#06090f;"
-               class="hidden md:inline-flex text-sm px-5 py-2 rounded-lg font-semibold hover:opacity-90 transition-opacity">
-                Start a Conversation
-            </a>
-            <!-- Hamburger — mobile only -->
-            <button id="menu-btn" onclick="toggleMobileMenu()"
-                    class="md:hidden flex flex-col justify-center items-center gap-1.5 w-10 h-10 rounded-lg"
-                    style="background:rgba(201,160,62,0.08); border:1px solid rgba(201,160,62,0.2);"
-                    aria-label="Toggle navigation">
-                <span id="hb1" class="block h-0.5 w-5 rounded-full transition-all duration-300" style="background:#e2bc6a;"></span>
-                <span id="hb2" class="block h-0.5 w-5 rounded-full transition-all duration-300" style="background:#e2bc6a;"></span>
-                <span id="hb3" class="block h-0.5 w-5 rounded-full transition-all duration-300" style="background:#e2bc6a;"></span>
-            </button>
-        </div>
-    </div>
-    <!-- Mobile menu panel -->
-    <div id="mobile-menu"
-         class="md:hidden overflow-hidden transition-all duration-300"
-         style="max-height:0; background:rgba(6,9,15,0.98); border-top:1px solid rgba(201,160,62,0.08);">
-        <div class="px-6 pb-6 pt-2 flex flex-col">
-            <a href="#projects"   onclick="toggleMobileMenu()" class="py-3.5 text-base font-medium border-b transition-colors hover:text-white" style="color:#94a3b8; border-color:rgba(255,255,255,0.05);">Projects</a>
-            <a href="#stack"      onclick="toggleMobileMenu()" class="py-3.5 text-base font-medium border-b transition-colors hover:text-white" style="color:#94a3b8; border-color:rgba(255,255,255,0.05);">Stack</a>
-            <a href="#about"      onclick="toggleMobileMenu()" class="py-3.5 text-base font-medium border-b transition-colors hover:text-white" style="color:#94a3b8; border-color:rgba(255,255,255,0.05);">About</a>
-            <a href="#experience" onclick="toggleMobileMenu()" class="py-3.5 text-base font-medium border-b transition-colors hover:text-white" style="color:#94a3b8; border-color:rgba(255,255,255,0.05);">Experience</a>
-            <a href="#beyond"     onclick="toggleMobileMenu()" class="py-3.5 text-base font-medium border-b transition-colors hover:text-white" style="color:#94a3b8; border-color:rgba(255,255,255,0.05);">Beyond Work</a>
-            <a href="#contact"    onclick="toggleMobileMenu()" class="py-3.5 text-base font-medium border-b transition-colors hover:text-white" style="color:#94a3b8; border-color:rgba(255,255,255,0.05);">Work With Me</a>
-            <a href="#coaching"   onclick="toggleMobileMenu()" class="py-3.5 text-base font-medium border-b transition-colors hover:text-white" style="color:#c9a03e; border-color:rgba(255,255,255,0.05);">Mock2Momentum</a>
-            <a href="#contact"
-               onclick="toggleMobileMenu()"
-               class="mt-5 text-center py-3.5 rounded-xl font-bold text-sm"
-               style="background:var(--gold); color:#06090f;">
-                Start a Conversation
-            </a>
-        </div>
-    </div>
-</nav>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </nav>
+    </header>
 
-<!-- ── HERO ────────────────────────────────────────────────────────────────── -->
-<section class="hero-bg min-h-screen flex flex-col justify-center items-center text-center px-6 relative overflow-hidden">
-    <div class="absolute inset-0 grid-overlay"></div>
-
-    <!-- corner ornaments -->
-    <div class="absolute top-24 left-10 w-24 h-24 rounded-full opacity-5"
-         style="background:radial-gradient(circle, var(--gold), transparent);"></div>
-    <div class="absolute bottom-20 right-10 w-40 h-40 rounded-full opacity-5"
-         style="background:radial-gradient(circle, var(--gold), transparent);"></div>
-
-    <div class="relative z-10 max-w-4xl">
-        <!-- availability badge -->
-        <div class="inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm mb-8"
-             style="background:rgba(201,160,62,0.08); border:1px solid rgba(201,160,62,0.22); color:#e2bc6a;">
-            <span class="w-2 h-2 rounded-full pulse-dot" style="background:#4ade80;"></span>
-            Fractional CTO &nbsp;·&nbsp; AI Advisory &nbsp;·&nbsp; Mock2Momentum Coaching
-        </div>
-
-        <h1 class="serif text-5xl md:text-6xl font-black tracking-tight leading-none mb-5">
-            Vipul <span class="gold-text">Kumar</span>
-        </h1>
-
-        <p class="text-xl md:text-2xl font-semibold mb-2" style="color:#cbd5e1;">
-            Chief AI Officer
-            <span style="color:rgba(201,160,62,0.5);">&nbsp;|&nbsp;</span>
-            <span style="color:#e2bc6a;">AI Transformation Practice Lead</span>
-        </p>
-        <p class="text-sm mb-1" style="color:#475569;">
-            Senior AI Data Architect &nbsp;·&nbsp; Azure AI &nbsp;·&nbsp; GCP Vertex AI &nbsp;·&nbsp; Agentic AI &nbsp;·&nbsp; GenAI / RAG
-        </p>
-        <p class="text-sm mb-12" style="color:#334155;">
-            Orange County, CA &nbsp;·&nbsp; Remote · Hybrid · On-site
-        </p>
-
-        <div class="flex flex-wrap gap-4 justify-center mb-16">
-            <a href="https://cal.com/vipul_kumar/discovery-call"
-               target="_blank" rel="noopener"
-               style="background:var(--gold); color:#06090f;"
-               class="px-8 py-4 rounded-xl font-bold transition-all hover:opacity-90 hover:scale-105 shadow-lg">
-                Book a Discovery Call
-            </a>
-            <a href="#contact"
-               style="border:1px solid rgba(201,160,62,0.3); color:#e2bc6a;"
-               class="px-8 py-4 rounded-xl font-semibold transition-all hover:border-yellow-400">
-                Start a Conversation
-            </a>
-            <a href="#coaching"
-               style="border:1px solid rgba(255,255,255,0.08); color:#94a3b8;"
-               class="px-8 py-4 rounded-xl font-semibold transition-all hover:text-white">
-                Mock2Momentum ↓
-            </a>
-        </div>
-
-        <!-- stats row -->
-        <div class="flex flex-wrap gap-10 justify-center">
-            <div class="text-center">
-                <div class="text-4xl font-black gold-text">25+</div>
-                <div class="text-xs uppercase tracking-widest mt-1" style="color:#475569;">Years Experience</div>
-            </div>
-            <div class="hidden md:block w-px self-stretch" style="background:rgba(201,160,62,0.15);"></div>
-            <div class="text-center">
-                <div class="text-4xl font-black gold-text">$50M+</div>
-                <div class="text-xs uppercase tracking-widest mt-1" style="color:#475569;">Programs Delivered</div>
-            </div>
-            <div class="hidden md:block w-px self-stretch" style="background:rgba(201,160,62,0.15);"></div>
-            <div class="text-center">
-                <div class="text-4xl font-black gold-text">4</div>
-                <div class="text-xs uppercase tracking-widest mt-1" style="color:#475569;">Live AI Products</div>
-            </div>
-            <div class="hidden md:block w-px self-stretch" style="background:rgba(201,160,62,0.15);"></div>
-            <div class="text-center">
-                <div class="text-4xl font-black gold-text">91%</div>
-                <div class="text-xs uppercase tracking-widest mt-1" style="color:#475569;">Diagnostic Accuracy</div>
-            </div>
-            <div class="hidden md:block w-px self-stretch" style="background:rgba(201,160,62,0.15);"></div>
-            <div class="text-center">
-                <div class="text-4xl font-black gold-text">7</div>
-                <div class="text-xs uppercase tracking-widest mt-1" style="color:#475569;">Countries Lived &amp; Worked</div>
-            </div>
-        </div>
-    </div>
-
-    <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2" style="color:#334155;">
-        <span class="text-xs uppercase tracking-widest">Scroll</span>
-        <svg class="w-4 h-4 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 9l-7 7-7-7"/>
-        </svg>
-    </div>
-</section>
-
-<!-- ── PROJECTS ─────────────────────────────────────────────────────────────── -->
-<section id="projects" class="py-28 px-6 max-w-6xl mx-auto">
-    <div class="text-center mb-16 reveal">
-        <p class="section-label mb-3">Portfolio</p>
-        <h2 class="serif text-4xl md:text-5xl font-black" style="color:#f1f5f9;">Deployed AI Ecosystems</h2>
-        <div class="gold-divider w-16 mx-auto mt-5"></div>
-        <p class="mt-5 max-w-xl mx-auto leading-relaxed" style="color:#64748b;">
-            Production systems at the intersection of AI, critical infrastructure, and real-world scale.
-        </p>
-    </div>
-
-    <div class="grid md:grid-cols-2 gap-6">
-
-        <!-- Kinetic Core -->
-        <div class="card reveal rounded-2xl p-8 relative overflow-hidden">
-            <div class="absolute top-0 right-0 w-40 h-40 rounded-full -translate-y-20 translate-x-20 pointer-events-none"
-                 style="background:radial-gradient(circle, rgba(201,160,62,0.06), transparent);"></div>
-            <div class="flex items-start justify-between mb-5">
-                <div class="w-12 h-12 rounded-xl flex items-center justify-center text-xl"
-                     style="background:rgba(201,160,62,0.1); border:1px solid rgba(201,160,62,0.2);">⚡</div>
-                <a href="https://kinetic-core.tech" target="_blank" rel="noopener"
-                   class="text-sm font-medium transition-colors hover:opacity-80" style="color:var(--gold);">Live ↗</a>
-            </div>
-            <h3 class="text-2xl font-bold mb-1" style="color:#f1f5f9;">Kinetic Core</h3>
-            <p class="text-xs uppercase tracking-wider font-semibold mb-4" style="color:var(--gold);">Autonomous Reliability for Critical Power</p>
-            <p class="text-sm leading-relaxed mb-6" style="color:#64748b;">
-                Fully serverless Azure-native multi-agent platform for data centers, hospitals, and industrial facilities.
-                Three AI agents (Diagnostic · Librarian · Planner) on GPT-4 + Ada-002 reasoning over IoT telemetry
-                and equipment manuals — raw telemetry to repair work order in under 2 minutes, 24/7.
-                Addresses $9k/minute cost-of-downtime and 14-hour manual diagnostic time.
+    <main>
+      <section class="hero" id="home">
+        <div class="wrap">
+          <div class="hero-content">
+            <p class="eyebrow">Executive AI leadership · Architecture · Advisory</p>
+            <h1>Vipul Kumar<br><span>Chief AI Officer &amp; Principal AI Architect</span></h1>
+            <p class="promise">
+              I help organizations move enterprise AI from promising pilots to secure,
+              governed production—with the business case and technical leadership to sustain it.
             </p>
-            <div class="flex flex-wrap gap-2 mb-5">
-                <span class="chip text-xs px-3 py-1 rounded-full">91% diagnostic accuracy</span>
-                <span class="chip text-xs px-3 py-1 rounded-full">&lt;2 min: telemetry → work order</span>
-                <span class="chip text-xs px-3 py-1 rounded-full">Zero hallucinated repair steps</span>
+            <p class="availability">Open to full-time, fractional, and contract leadership roles</p>
+            <div class="actions">
+              <a class="button" href="#contact">Discuss a leadership or advisory role</a>
+              <a class="button button-secondary" href="#work">Explore selected work</a>
             </div>
-            <div class="flex flex-wrap gap-2">
-                <span class="tag text-xs px-2 py-1 rounded-md">Azure OpenAI / GPT-4</span>
-                <span class="tag text-xs px-2 py-1 rounded-md">IoT Hub / Event Grid</span>
-                <span class="tag text-xs px-2 py-1 rounded-md">Azure AI Search</span>
-                <span class="tag text-xs px-2 py-1 rounded-md">Container Apps</span>
-                <span class="tag text-xs px-2 py-1 rounded-md">Bicep IaC</span>
-            </div>
+          </div>
         </div>
+      </section>
 
-        <!-- VoltLedger -->
-        <div class="card reveal rounded-2xl p-8 relative overflow-hidden">
-            <div class="absolute top-0 right-0 w-40 h-40 rounded-full -translate-y-20 translate-x-20 pointer-events-none"
-                 style="background:radial-gradient(circle, rgba(201,160,62,0.06), transparent);"></div>
-            <div class="flex items-start justify-between mb-5">
-                <div class="w-12 h-12 rounded-xl flex items-center justify-center text-xl"
-                     style="background:rgba(201,160,62,0.1); border:1px solid rgba(201,160,62,0.2);">🔋</div>
-                <a href="https://volt-ledger.com" target="_blank" rel="noopener"
-                   class="text-sm font-medium transition-colors hover:opacity-80" style="color:var(--gold);">Live ↗</a>
-            </div>
-            <h3 class="text-2xl font-bold mb-1" style="color:#f1f5f9;">VoltLedger</h3>
-            <p class="text-xs uppercase tracking-wider font-semibold mb-4" style="color:var(--gold);">EV Battery Intelligence API</p>
-            <p class="text-sm leading-relaxed mb-6" style="color:#64748b;">
-                Financial-grade EV battery risk and residual intelligence for lenders, insurers, and fleet operators.
-                Composite 0–1000 risk index (5 sub-scores), A–F grading, 60-month residual value forecasting,
-                LTV recommendations with risk premium in basis points, and second-life viability pathway.
-                EU Battery Passport-ready for the 2027 mandate.
+      <section class="proof-strip" id="proof" aria-label="Areas of experience">
+        <div class="proof-item">
+          <strong>Enterprise AI transformation</strong>
+          <span>Strategy, architecture, and delivery leadership</span>
+        </div>
+        <div class="proof-item">
+          <strong>Economics, security &amp; governance</strong>
+          <span>Designed for executive decisions and accountable deployment</span>
+        </div>
+        <div class="proof-item">
+          <strong>Builder’s perspective</strong>
+          <span>Hands-on product and demonstrator experience</span>
+        </div>
+      </section>
+
+      <section class="section wrap" id="approach">
+        <div class="section-heading">
+          <p class="eyebrow">How I help</p>
+          <h2>Move from AI ambition to accountable outcomes.</h2>
+          <p>
+            Executive leadership, technical depth, and practical governance need to work
+            together—not compete for attention.
+          </p>
+        </div>
+        <div class="pillars">
+          <article class="pillar">
+            <span class="pillar-number">01 / VALUE</span>
+            <h3>Make the investment case</h3>
+            <p>Prioritize opportunities around measurable business needs and realistic economics.</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar-number">02 / DELIVERY</span>
+            <h3>Build for production</h3>
+            <p>Align architecture, evaluation, teams, and operating model for dependable delivery.</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar-number">03 / TRUST</span>
+            <h3>Govern from the start</h3>
+            <p>Make security, human oversight, and evidence part of the system—not an afterthought.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-rule" id="work">
+        <div class="wrap">
+          <div class="section-heading">
+            <p class="eyebrow">Selected work</p>
+            <h2>Enterprise challenges, practical AI, accountable delivery.</h2>
+          </div>
+          <p class="section-intro">
+            Each story is labeled as a client engagement, offering, proof of concept, or
+            reference build. Measured evidence is separated from proposed targets and plans.
+          </p>
+          <div class="work-grid">
+            <article class="work-card">
+              <span class="card-kicker">Client engagement · anonymized</span>
+              <h3>AI-assisted intake and estimation</h3>
+              <p>
+                A human-reviewed workflow for turning operational requests into costed,
+                scheduled, approval-ready decisions with audit lineage.
+              </p>
+              <a class="card-status" href="case-studies/automaker-demand-intelligence.html">
+                Read the case study <span aria-hidden="true">→</span>
+              </a>
+            </article>
+            <article class="work-card">
+              <span class="card-kicker">Offering · internal pipeline evidence</span>
+              <h3>AI-native quality engineering</h3>
+              <p>
+                A six-layer quality stack for connected software, with client targets kept
+                distinct from internal pipeline results.
+              </p>
+              <a class="card-status" href="case-studies/ai-native-quality-engineering.html">
+                Read the case study <span aria-hidden="true">→</span>
+              </a>
+            </article>
+            <article class="work-card">
+              <span class="card-kicker">Proof of concept · synthetic data</span>
+              <h3>Cockpit &amp; OTA release assurance</h3>
+              <p>
+                A virtual cockpit fleet compares declared changes, blocks unexplained
+                differences, and captures release evidence.
+              </p>
+              <a class="card-status" href="case-studies/cockpit-ota-release-assurance.html">
+                Read the case study <span aria-hidden="true">→</span>
+              </a>
+            </article>
+          </div>
+          <p class="actions">
+            <a class="button" href="case-studies/index.html">Explore all 7 case studies</a>
+          </p>
+        </div>
+      </section>
+
+      <section class="section section-dark" id="engagements">
+        <div class="wrap">
+          <div class="section-heading">
+            <p class="eyebrow">Ways to work together</p>
+            <h2>Leadership and advisory shaped around the problem.</h2>
+            <p>
+              Available for full-time executive or senior architecture roles, as well as
+              fractional and contract engagements.
             </p>
-            <div class="flex flex-wrap gap-2 mb-5">
-                <span class="chip text-xs px-3 py-1 rounded-full">142ms median API latency</span>
-                <span class="chip text-xs px-3 py-1 rounded-full">500K+ API calls/month</span>
-                <span class="chip text-xs px-3 py-1 rounded-full">EU Battery Passport-ready</span>
-            </div>
-            <div class="flex flex-wrap gap-2">
-                <span class="tag text-xs px-2 py-1 rounded-md">GCP Cloud Run</span>
-                <span class="tag text-xs px-2 py-1 rounded-md">Next.js 14</span>
-                <span class="tag text-xs px-2 py-1 rounded-md">Fastify / TypeScript</span>
-                <span class="tag text-xs px-2 py-1 rounded-md">PostgreSQL / Prisma</span>
-                <span class="tag text-xs px-2 py-1 rounded-md">Stripe</span>
-            </div>
+          </div>
+          <div class="service-grid">
+            <article class="service-card">
+              <span class="card-kicker">Leadership</span>
+              <h3>Executive AI leadership</h3>
+              <p>
+                Set direction, align stakeholders, and lead teams from opportunity selection
+                through delivery.
+              </p>
+            </article>
+            <article class="service-card">
+              <span class="card-kicker">Advisory</span>
+              <h3>Pilot to production</h3>
+              <p>
+                Shape architecture, evaluation, operating model, and delivery oversight for
+                enterprise AI.
+              </p>
+            </article>
+            <article class="service-card">
+              <span class="card-kicker">Trust</span>
+              <h3>AI governance and security</h3>
+              <p>
+                Embed risk management, human review, and auditable controls into AI systems
+                and programs.
+              </p>
+            </article>
+          </div>
         </div>
+      </section>
 
-        <!-- ReSkillio -->
-        <div class="card reveal rounded-2xl p-8 relative overflow-hidden">
-            <div class="absolute top-0 right-0 w-40 h-40 rounded-full -translate-y-20 translate-x-20 pointer-events-none"
-                 style="background:radial-gradient(circle, rgba(201,160,62,0.06), transparent);"></div>
-            <div class="flex items-start justify-between mb-5">
-                <div class="w-12 h-12 rounded-xl flex items-center justify-center text-xl"
-                     style="background:rgba(201,160,62,0.1); border:1px solid rgba(201,160,62,0.2);">🎯</div>
-                <a href="https://reskillio.com" target="_blank" rel="noopener"
-                   class="text-sm font-medium transition-colors hover:opacity-80" style="color:var(--gold);">Live ↗</a>
-            </div>
-            <h3 class="text-2xl font-bold mb-1" style="color:#f1f5f9;">ReSkillio</h3>
-            <p class="text-xs uppercase tracking-wider font-semibold mb-4" style="color:var(--gold);">AI Workforce Intelligence Platform</p>
-            <p class="text-sm leading-relaxed mb-6" style="color:#64748b;">
-                Enterprise-grade AI career intelligence platform. Upload a resume: get a 5-stage pipeline delivering
-                200+ extracted skills via spaCy NLP, vector-based gap scoring against 8 industry centroids,
-                a Gemini-written career narrative, 90-day reskilling roadmap, and a live opportunity radar
-                for fractional, consulting, and advisory roles.
+      <section class="section section-rule" id="insights">
+        <div class="wrap">
+          <div class="section-heading">
+            <p class="eyebrow">Insights</p>
+            <h2>Make the important decisions before the model goes live.</h2>
+            <p>
+              A home for practical writing on AI economics, security, governance, and
+              quantum readiness. Individual articles will be added after review.
             </p>
-            <div class="flex flex-wrap gap-2 mb-5">
-                <span class="chip text-xs px-3 py-1 rounded-full">40–60% role-fit accuracy gain</span>
-                <span class="chip text-xs px-3 py-1 rounded-full">100K+ candidate profiles</span>
-                <span class="chip text-xs px-3 py-1 rounded-full">768-dim Vertex AI embeddings</span>
-            </div>
-            <div class="flex flex-wrap gap-2">
-                <span class="tag text-xs px-2 py-1 rounded-md">Vertex AI / Gemini 2.5</span>
-                <span class="tag text-xs px-2 py-1 rounded-md">BigQuery Medallion</span>
-                <span class="tag text-xs px-2 py-1 rounded-md">LangGraph / CrewAI</span>
-                <span class="tag text-xs px-2 py-1 rounded-md">FastAPI / spaCy</span>
-                <span class="tag text-xs px-2 py-1 rounded-md">Cloud Run</span>
-            </div>
+          </div>
+          <div class="insight-grid">
+            <article class="insight-card">
+              <span class="card-kicker">AI value &amp; economics</span>
+              <h3>Make the CFO case</h3>
+              <p>Inference cost, total cost of ownership, and evidence-backed return.</p>
+            </article>
+            <article class="insight-card">
+              <span class="card-kicker">Security &amp; governance</span>
+              <h3>Build trust into the system</h3>
+              <p>Privilege boundaries, data residency, auditability, and human oversight.</p>
+            </article>
+            <article class="insight-card">
+              <span class="card-kicker">Quantum readiness</span>
+              <h3>Know what needs to change</h3>
+              <p>Inventory, evidence-bound assessment, and a migration roadmap.</p>
+            </article>
+          </div>
         </div>
+      </section>
 
-        <!-- RasoiLink -->
-        <div class="card reveal rounded-2xl p-8 relative overflow-hidden">
-            <div class="absolute top-0 right-0 w-40 h-40 rounded-full -translate-y-20 translate-x-20 pointer-events-none"
-                 style="background:radial-gradient(circle, rgba(201,160,62,0.06), transparent);"></div>
-            <div class="flex items-start justify-between mb-5">
-                <div class="w-12 h-12 rounded-xl flex items-center justify-center text-xl"
-                     style="background:rgba(201,160,62,0.1); border:1px solid rgba(201,160,62,0.2);">🍛</div>
-                <a href="https://rasoilink.com" target="_blank" rel="noopener"
-                   class="text-sm font-medium transition-colors hover:opacity-80" style="color:var(--gold);">Live ↗</a>
-            </div>
-            <h3 class="text-2xl font-bold mb-1" style="color:#f1f5f9;">RasoiLink</h3>
-            <p class="text-xs uppercase tracking-wider font-semibold mb-4" style="color:var(--gold);">Multilingual AI Talent Marketplace</p>
-            <p class="text-sm leading-relaxed mb-6" style="color:#64748b;">
-                Voice-first multilingual NLP matching platform for the Indian restaurant ecosystem across the US.
-                RAG-style retrieval with FAISS vector embeddings matches workers and restaurant owners across
-                9 dimensions in 8 Indian languages + English — WhatsApp-native, GCP-hosted, 50K+ active users.
+      <section class="section" id="demonstrators">
+        <div class="wrap">
+          <div class="section-heading">
+            <p class="eyebrow">Solution demonstrators</p>
+            <h2>Show the work clearly—and label it honestly.</h2>
+            <p>
+              These are demonstrations of concepts and workflows, not claims of client
+              deployment. Prospect identities are not included.
             </p>
-            <div class="flex flex-wrap gap-2 mb-5">
-                <span class="chip text-xs px-3 py-1 rounded-full">50K+ active users</span>
-                <span class="chip text-xs px-3 py-1 rounded-full">8 Indian languages + English</span>
-                <span class="chip text-xs px-3 py-1 rounded-full">Voice-first · WhatsApp-native</span>
-            </div>
-            <div class="flex flex-wrap gap-2">
-                <span class="tag text-xs px-2 py-1 rounded-md">GCP</span>
-                <span class="tag text-xs px-2 py-1 rounded-md">FAISS Vector Search</span>
-                <span class="tag text-xs px-2 py-1 rounded-md">Fastify / TypeScript</span>
-                <span class="tag text-xs px-2 py-1 rounded-md">React Native / Expo</span>
-                <span class="tag text-xs px-2 py-1 rounded-md">PostgreSQL</span>
-            </div>
+          </div>
+          <div class="demo-grid">
+            <article class="demo-card">
+              <span class="card-kicker">Demonstrator</span>
+              <h3>Defense MRO</h3>
+              <p>A reliability pilot demonstration using synthetic scenarios, with engineer approval required.</p>
+              <a class="card-status" href="case-studies/defense-mro-reliability-engine.html">Read the case study →</a>
+            </article>
+            <article class="demo-card">
+              <span class="card-kicker">Demonstrator</span>
+              <h3>ImpactAI QE</h3>
+              <p>A demonstration of AI-assisted quality engineering and backlog workflows.</p>
+            </article>
+          </div>
         </div>
+      </section>
 
-    </div>
-</section>
-
-<div class="gold-divider max-w-6xl mx-auto opacity-30"></div>
-
-<!-- ── TECH STACK ────────────────────────────────────────────────────────────── -->
-<section id="stack" class="py-28 px-6" style="background:#07090e;">
-    <div class="max-w-6xl mx-auto">
-        <div class="text-center mb-16 reveal">
-            <p class="section-label mb-3">Technology</p>
-            <h2 class="serif text-4xl md:text-5xl font-black" style="color:#f1f5f9;">The Architect's Stack</h2>
-            <div class="gold-divider w-16 mx-auto mt-5"></div>
-            <p class="mt-5 max-w-xl mx-auto" style="color:#64748b;">Every layer chosen for production reliability, not demo day.</p>
+      <section class="section section-rule" id="ventures">
+        <div class="wrap">
+          <div class="section-heading">
+            <p class="eyebrow">Ventures &amp; labs</p>
+            <h2>Products at their actual stage of development.</h2>
+          </div>
+          <div class="venture-grid">
+            <article class="venture-card">
+              <div>
+                <h3>RasoiLink</h3>
+                <p>Multilingual restaurant discovery product.</p>
+              </div>
+              <span class="status">Beta</span>
+            </article>
+            <article class="venture-card">
+              <div>
+                <h3>VoltLedger</h3>
+                <p>Energy and sustainability platform.</p>
+              </div>
+              <span class="status">Waitlist</span>
+            </article>
+            <article class="venture-card">
+              <div>
+                <h3>ReSkillio</h3>
+                <p>AI-powered career intelligence product.</p>
+              </div>
+              <span class="status">Beta</span>
+            </article>
+          </div>
         </div>
+      </section>
 
-        <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-5 reveal">
-            <div class="card rounded-xl p-6">
-                <div class="font-bold text-xs uppercase tracking-wider mb-5" style="color:var(--gold);">AI &amp; GenAI</div>
-                <ul class="space-y-2.5">
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>Azure OpenAI / GPT-4</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>GCP Vertex AI / Gemini</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>LangChain · LangGraph · CrewAI</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>RAG / Vector Search</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>FAISS · Pinecone · ChromaDB</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>spaCy NLP · HuggingFace</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>Eval Harness · LLMOps</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>AI Observability &amp; Drift Monitoring</li>
-                </ul>
-            </div>
-            <div class="card rounded-xl p-6">
-                <div class="font-bold text-xs uppercase tracking-wider mb-5" style="color:var(--gold);">Cloud &amp; MLOps</div>
-                <ul class="space-y-2.5">
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>Azure IoT Hub / Event Grid</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>Azure AI Search / CosmosDB</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>GCP BigQuery / BigLake</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>Vertex AI Pipelines</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>Medallion Architecture</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>Model Registry &amp; Drift Monitor</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>Prometheus · Grafana · OpenTelemetry</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>AWS (SageMaker · S3 · Lambda)</li>
-                </ul>
-            </div>
-            <div class="card rounded-xl p-6">
-                <div class="font-bold text-xs uppercase tracking-wider mb-5" style="color:var(--gold);">Backend &amp; Data</div>
-                <ul class="space-y-2.5">
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>FastAPI / Python 3.12</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>Fastify / TypeScript</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>PostgreSQL / Prisma</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>Redis / BullMQ</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>PySpark · Apache Beam</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>MLflow · Data Mesh</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>TensorFlow · PyTorch · ONNX</li>
-                </ul>
-            </div>
-            <div class="card rounded-xl p-6">
-                <div class="font-bold text-xs uppercase tracking-wider mb-5" style="color:var(--gold);">Frontend &amp; DevOps</div>
-                <ul class="space-y-2.5">
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>Next.js 14 / React 18</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>React Native / Expo</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>Tailwind CSS</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>GitHub Actions CI/CD</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>Bicep IaC / Terraform</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>Docker / Railway</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>Turborepo / pnpm</li>
-                </ul>
-            </div>
+      <section class="section wrap" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>Executive perspective, grounded in building.</h2>
+          <p>
+            I work across AI leadership, architecture, and hands-on product development,
+            connecting business priorities with systems teams can govern and operate.
+          </p>
         </div>
-
-        <!-- Self-Hosted LLM + Inference Observability cards -->
-        <div class="mt-5 grid sm:grid-cols-2 gap-5 reveal">
-            <div class="card rounded-xl p-6">
-                <div class="font-bold text-xs uppercase tracking-wider mb-5" style="color:var(--gold);">Self-Hosted LLM Serving</div>
-                <ul class="space-y-2.5">
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>vLLM · PagedAttention · Continuous Batching</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>AWQ 4-bit Quantization (VRAM vs. quality)</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>OpenAI-compatible Inference Protocol</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>FastAPI Inference Gateway · SSE Streaming</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>Groq LPU Inference</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>Qwen · Llama · Mistral model families</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>Load-tested: 1 → 10 → 50 concurrent users</li>
-                </ul>
-            </div>
-            <div class="card rounded-xl p-6">
-                <div class="font-bold text-xs uppercase tracking-wider mb-5" style="color:var(--gold);">Inference Observability</div>
-                <ul class="space-y-2.5">
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>Prometheus · Grafana dashboards-as-code</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>TTFT histograms (perceived latency)</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>Tokens/sec throughput tracking</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>Embedding latency histograms</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>OpenTelemetry · Azure App Insights</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>Drift alerting · Baseline comparison</li>
-                    <li class="text-sm flex gap-2" style="color:#94a3b8;"><span class="w-1 h-1 rounded-full flex-shrink-0 mt-2" style="background:var(--gold);"></span>Docker Compose → Kubernetes · HF Spaces</li>
-                </ul>
-            </div>
+        <div class="partner-note">
+          <p>
+            <strong>Altacent Partners</strong> · Co-founder and US Partner.
+            VKDesignLabs is being developed as my partner page for the firm.
+          </p>
         </div>
+      </section>
 
-        <!-- AI Reliability Strip -->
-        <div class="mt-10 reveal rounded-2xl overflow-hidden" style="background:linear-gradient(135deg, #070c14 0%, #0a0e18 60%, #060b13 100%); border:1px solid rgba(201,160,62,0.25);">
-
-            <!-- Top label bar -->
-            <div class="px-8 pt-6 pb-4 flex items-center gap-4" style="border-bottom:1px solid rgba(201,160,62,0.08);">
-                <span class="section-label">Signature Methodology</span>
-                <div class="flex-1 h-px" style="background:rgba(201,160,62,0.1);"></div>
-                <span class="text-xs" style="color:#334155;">Production AI &nbsp;·&nbsp; LLMOps &nbsp;·&nbsp; Eval Engineering</span>
+      <section class="section section-rule" id="contact">
+        <div class="wrap">
+          <div class="section-heading">
+            <p class="eyebrow">Start a conversation</p>
+            <h2>Discuss an executive role or an enterprise AI challenge.</h2>
+            <p>Open to full-time, fractional, and contract leadership roles, and selected advisory engagements.</p>
+          </div>
+          <div class="contact-form-grid">
+            <div class="contact-side">
+              <h3>Tell me what you are looking for.</h3>
+              <p>I’ll review your note and respond within 24 hours. If you prefer to talk first, book a 30-minute discovery call.</p>
+              <a class="button button-secondary-light" href="https://cal.com/vipul_kumar/discovery-call" target="_blank" rel="noopener noreferrer">
+                Book a discovery call
+              </a>
+              <p class="form-note">No obligation. If it’s a fit, we can use the call to scope the next step.</p>
             </div>
-
-            <div class="grid md:grid-cols-5 gap-0">
-
-                <!-- LEFT — content -->
-                <div class="md:col-span-3 p-8 md:p-10 flex flex-col justify-center">
-
-                    <h3 class="serif text-3xl md:text-4xl font-black mb-2 leading-tight" style="color:#f1f5f9;">
-                        Evaluation is the Product.
-                    </h3>
-                    <p class="text-sm font-medium mb-6" style="color:var(--gold);">
-                        If you can't measure reliability, you're not building enterprise AI. You're building a demo.
-                    </p>
-
-                    <blockquote class="border-l-2 pl-5 mb-7 italic text-base leading-relaxed"
-                                style="border-color:var(--gold); color:#94a3b8;">
-                        "When you quote 91% diagnostic accuracy on a held-out test set — what's your eval harness? Golden dataset, scoring rubric, handling agent non-determinism."
-                    </blockquote>
-
-                    <!-- Metric chips -->
-                    <div class="flex flex-wrap gap-3 mb-7">
-                        <span class="chip text-xs px-4 py-2 rounded-full font-semibold">91% Top-1 Diagnostic Accuracy</span>
-                        <span class="chip text-xs px-4 py-2 rounded-full font-semibold">97% Top-3 Recall</span>
-                        <span class="chip text-xs px-4 py-2 rounded-full font-semibold">100% Citation Faithfulness</span>
-                    </div>
-
-                    <!-- 6-layer framework -->
-                    <p class="text-xs uppercase tracking-wider font-semibold mb-4" style="color:#475569;">The Eval Framework — 6 Layers</p>
-                    <div class="grid sm:grid-cols-2 gap-2.5 mb-7">
-                        <div class="flex gap-3 items-start">
-                            <span class="text-xs font-bold px-2 py-0.5 rounded flex-shrink-0 mt-0.5" style="background:rgba(201,160,62,0.12); color:var(--gold);">01</span>
-                            <p class="text-sm" style="color:#64748b;">Hand-labeled <strong style="color:#94a3b8;">golden dataset</strong> of 200 real incidents</p>
-                        </div>
-                        <div class="flex gap-3 items-start">
-                            <span class="text-xs font-bold px-2 py-0.5 rounded flex-shrink-0 mt-0.5" style="background:rgba(201,160,62,0.12); color:var(--gold);">02</span>
-                            <p class="text-sm" style="color:#64748b;"><strong style="color:#94a3b8;">Adversarial edge cases</strong> targeting known LLM failure modes</p>
-                        </div>
-                        <div class="flex gap-3 items-start">
-                            <span class="text-xs font-bold px-2 py-0.5 rounded flex-shrink-0 mt-0.5" style="background:rgba(201,160,62,0.12); color:var(--gold);">03</span>
-                            <p class="text-sm" style="color:#64748b;"><strong style="color:#94a3b8;">Multi-run scoring</strong> to account for model non-determinism</p>
-                        </div>
-                        <div class="flex gap-3 items-start">
-                            <span class="text-xs font-bold px-2 py-0.5 rounded flex-shrink-0 mt-0.5" style="background:rgba(201,160,62,0.12); color:var(--gold);">04</span>
-                            <p class="text-sm" style="color:#64748b;"><strong style="color:#94a3b8;">Stability regression</strong> across every prompt and model change</p>
-                        </div>
-                        <div class="flex gap-3 items-start">
-                            <span class="text-xs font-bold px-2 py-0.5 rounded flex-shrink-0 mt-0.5" style="background:rgba(201,160,62,0.12); color:var(--gold);">05</span>
-                            <p class="text-sm" style="color:#64748b;"><strong style="color:#94a3b8;">Automated CI/CD evaluation</strong> gates on every PR</p>
-                        </div>
-                        <div class="flex gap-3 items-start">
-                            <span class="text-xs font-bold px-2 py-0.5 rounded flex-shrink-0 mt-0.5" style="background:rgba(201,160,62,0.12); color:var(--gold);">06</span>
-                            <p class="text-sm" style="color:#64748b;"><strong style="color:#94a3b8;">Drift monitoring</strong> via persisted eval telemetry over time</p>
-                        </div>
-                    </div>
-
-                    <p class="text-sm italic leading-relaxed" style="color:#475569;">
-                        Agentic systems don't fail loudly.
-                        <strong style="color:#94a3b8;">They fail convincingly.</strong>
-                        Enterprise AI maturity is moving from "can the model answer?" to
-                        "can the system prove reliability repeatedly under uncertainty?" That's a very different engineering problem.
-                    </p>
+            <form id="inquiry-form" class="site-form" method="post" action="/api/submit-inquiry">
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="inquiry-name">Name <span aria-hidden="true">*</span></label>
+                  <input id="inquiry-name" name="name" type="text" autocomplete="name" required>
                 </div>
-
-                <!-- RIGHT — eval image -->
-                <div class="md:col-span-2 flex items-center justify-center p-6 md:p-8 relative overflow-hidden">
-                    <div class="absolute inset-0 pointer-events-none"
-                         style="background:radial-gradient(ellipse at center, rgba(201,160,62,0.06) 0%, transparent 70%);"></div>
-                    <img src="AI Eval.png"
-                         alt="AI Evaluation Harness — Production Reliability Framework"
-                         class="relative z-10 w-full object-contain rounded-xl"
-                         style="filter: drop-shadow(0 20px 40px rgba(0,0,0,0.7));
-                                border: 1px solid rgba(201,160,62,0.15);">
+                <div class="form-field">
+                  <label for="inquiry-email">Email <span aria-hidden="true">*</span></label>
+                  <input id="inquiry-email" name="email" type="email" autocomplete="email" required>
                 </div>
-            </div>
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="inquiry-phone">Phone</label>
+                  <input id="inquiry-phone" name="phone" type="tel" autocomplete="tel">
+                </div>
+                <div class="form-field">
+                  <label for="inquiry-company">Company</label>
+                  <input id="inquiry-company" name="company" type="text" autocomplete="organization">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="inquiry-type">What are you exploring? <span aria-hidden="true">*</span></label>
+                  <select id="inquiry-type" name="inquiryType" required>
+                    <option value="" selected disabled>Select an option</option>
+                    <option value="Full-time executive / C-level role">Full-time executive / C-level role</option>
+                    <option value="Senior or Chief AI Architect role">Senior or Chief AI Architect role</option>
+                    <option value="Fractional executive leadership">Fractional executive leadership</option>
+                    <option value="Contract leadership">Contract leadership</option>
+                    <option value="AI transformation advisory">AI transformation advisory</option>
+                    <option value="Architecture diagnostic">Architecture diagnostic</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="inquiry-budget">Budget range (if applicable)</label>
+                  <select id="inquiry-budget" name="budget">
+                    <option value="" selected>Select a range</option>
+                    <option value="Not applicable">Not applicable</option>
+                    <option value="Under $10K/mo">Under $10K/mo</option>
+                    <option value="$10–20K/mo">$10–20K/mo</option>
+                    <option value="$20K+/mo">$20K+/mo</option>
+                    <option value="Not sure">Not sure yet</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="inquiry-message">What would you like to discuss?</label>
+                <textarea id="inquiry-message" name="message" rows="4"></textarea>
+              </div>
+              <div class="honeypot-field" aria-hidden="true">
+                <label for="inquiry-website">Leave this field empty</label>
+                <input id="inquiry-website" name="website" type="text" tabindex="-1" autocomplete="off">
+              </div>
+              <button class="button form-submit" type="submit" id="submit-btn">Send inquiry</button>
+              <div id="form-msg" class="form-message" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
         </div>
+      </section>
 
-        <!-- Certifications -->
-        <div class="mt-8 reveal card rounded-xl p-7">
-            <div class="font-bold text-xs uppercase tracking-wider mb-5" style="color:var(--gold);">Certifications</div>
-            <div class="flex flex-wrap gap-3">
-                <span class="text-sm px-4 py-2 rounded-lg font-medium" style="background:rgba(201,160,62,0.08); border:1px solid rgba(201,160,62,0.2); color:#e2bc6a;">Azure AI Engineer Associate</span>
-                <span class="text-sm px-4 py-2 rounded-lg font-medium" style="background:rgba(201,160,62,0.08); border:1px solid rgba(201,160,62,0.2); color:#e2bc6a;">AWS Solutions Architect Associate</span>
-                <span class="text-sm px-4 py-2 rounded-lg font-medium" style="background:rgba(201,160,62,0.08); border:1px solid rgba(201,160,62,0.2); color:#e2bc6a;">GCP Professional Data Engineer</span>
-                <span class="text-sm px-4 py-2 rounded-lg font-medium" style="background:rgba(201,160,62,0.06); border:1px solid rgba(201,160,62,0.14); color:#94a3b8;">GCP Professional ML Engineer <span class="text-xs opacity-60">· in progress · 2026</span></span>
+      <section class="section section-dark coaching-section" id="coaching" aria-labelledby="coaching-title">
+        <div class="wrap">
+          <div class="section-heading">
+            <p class="eyebrow">Free · No obligation · 30 minutes</p>
+            <h2 id="coaching-title">Mock2Momentum</h2>
+            <p>A practical mock interview and resume review for experienced IT professionals preparing for AI roles.</p>
+          </div>
+          <div class="contact-form-grid">
+            <div class="contact-side">
+              <h3>A candid conversation about your next move.</h3>
+              <p>We’ll review your background against AI role expectations, work through a mock interview, and identify practical preparation gaps.</p>
+              <ul class="coaching-points">
+                <li>Resume review against AI job requirements</li>
+                <li>Mock interview and honest market assessment</li>
+                <li>Specific preparation gaps and what to study next</li>
+              </ul>
+              <p class="form-note">Best suited to experienced IT managers, engineers, and architects moving toward AI, data, or platform roles.</p>
             </div>
+            <form id="coaching-form" class="site-form" method="post" action="/api/submit-coaching">
+              <p class="form-intro">Tell me a little about your background. After submitting, you can choose a time slot.</p>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="coach-name">Name <span aria-hidden="true">*</span></label>
+                  <input id="coach-name" name="name" type="text" autocomplete="name" required>
+                </div>
+                <div class="form-field">
+                  <label for="coach-email">Email <span aria-hidden="true">*</span></label>
+                  <input id="coach-email" name="email" type="email" autocomplete="email" required>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="coach-phone">Phone</label>
+                  <input id="coach-phone" name="phone" type="tel" autocomplete="tel">
+                </div>
+                <div class="form-field">
+                  <label for="years-exp">Years in IT</label>
+                  <input id="years-exp" name="yearsExp" type="text">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="current-role">Current role <span aria-hidden="true">*</span></label>
+                  <input id="current-role" name="currentRole" type="text" required>
+                </div>
+                <div class="form-field">
+                  <label for="target-role">Target AI role <span aria-hidden="true">*</span></label>
+                  <input id="target-role" name="targetRole" type="text" required>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="prep-gap">Biggest preparation gap</label>
+                <textarea id="prep-gap" name="prepGap" rows="3"></textarea>
+              </div>
+              <div class="form-field">
+                <label for="coach-linkedin">LinkedIn URL (optional)</label>
+                <input id="coach-linkedin" name="linkedin" type="url" autocomplete="url">
+              </div>
+              <div class="honeypot-field" aria-hidden="true">
+                <label for="coaching-website">Leave this field empty</label>
+                <input id="coaching-website" name="coachWebsite" type="text" tabindex="-1" autocomplete="off">
+              </div>
+              <button class="button form-submit" type="submit" id="coaching-btn">Submit &amp; pick a time slot</button>
+              <div id="coaching-msg" class="form-message" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
         </div>
-    </div>
-</section>
+      </section>
+    </main>
 
-<div class="gold-divider max-w-6xl mx-auto opacity-30"></div>
-
-<!-- ── ABOUT ──────────────────────────────────────────────────────────────────── -->
-<section id="about" class="py-28 px-6 max-w-6xl mx-auto">
-    <div class="grid md:grid-cols-5 gap-16 items-center">
-        <div class="md:col-span-3 reveal">
-            <p class="section-label mb-3">About</p>
-            <h2 class="serif text-4xl md:text-5xl font-black mb-8 leading-tight" style="color:#f1f5f9;">
-                The Bridge Between<br>
-                <span class="gold-text">Vision &amp; Production</span>
-            </h2>
-            <div class="space-y-5 leading-relaxed" style="color:#94a3b8;">
-                <p>
-                    With over 25 years of experience across manufacturing, energy, critical power, logistics, healthcare,
-                    and financial services, I architect AI operating systems for the physical world.
-                    From scaling <strong style="color:#e2e8f0;">$50M+ transformation programs</strong> at Fortune 500 enterprises
-                    to founder-led ventures solving real problems in EV finance, workforce intelligence,
-                    and critical infrastructure reliability.
-                </p>
-                <p>
-                    My engineering philosophy is grounded in the <strong style="color:#e2e8f0;">Medallion Architecture</strong> principle:
-                    raw data is worthless until it flows through bronze, silver, and gold layers into deterministic,
-                    auditable, production-ready intelligence. Every system I build must be observable,
-                    hallucination-guarded, and drift-monitored — not just accurate in a notebook.
-                </p>
-                <p>
-                    I've led teams of 10–40 engineers, presented reference architectures to CXO and board-level
-                    stakeholders at 12+ Fortune 500 clients, and closed $30M+ in multi-year AI engagements.
-                    The track record: 20–60% productivity and decision-cycle gains across every vertical I've touched.
-                </p>
-            </div>
-
-            <!-- Practice Engagement Model -->
-            <div class="mt-8 p-6 rounded-xl" style="background:rgba(201,160,62,0.04); border:1px solid rgba(201,160,62,0.12);">
-                <p class="text-xs uppercase tracking-widest font-semibold mb-4" style="color:var(--gold);">Practice Engagement Model</p>
-                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-4">
-                    <div class="text-center py-2.5 px-2 rounded-lg" style="background:rgba(201,160,62,0.1); border:1px solid rgba(201,160,62,0.2);">
-                        <div class="text-xs font-bold mb-0.5" style="color:#e2bc6a;">Phase 0</div>
-                        <div class="text-xs" style="color:#64748b;">Discovery &amp; Qualification</div>
-                    </div>
-                    <div class="text-center py-2.5 px-2 rounded-lg" style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.06);">
-                        <div class="text-xs font-bold mb-0.5" style="color:#94a3b8;">Phase 1</div>
-                        <div class="text-xs" style="color:#475569;">Foundation &amp; Proof</div>
-                    </div>
-                    <div class="text-center py-2.5 px-2 rounded-lg" style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.06);">
-                        <div class="text-xs font-bold mb-0.5" style="color:#94a3b8;">Phase 2</div>
-                        <div class="text-xs" style="color:#475569;">Production &amp; Scale</div>
-                    </div>
-                    <div class="text-center py-2.5 px-2 rounded-lg" style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.06);">
-                        <div class="text-xs font-bold mb-0.5" style="color:#94a3b8;">Phase 3</div>
-                        <div class="text-xs" style="color:#475569;">Operate &amp; Evolve</div>
-                    </div>
-                </div>
-                <p class="text-xs leading-relaxed" style="color:#475569;">
-                    5×5×5 Business / Data / Org readiness scoring &nbsp;·&nbsp; Explicit exit ramps at every phase &nbsp;·&nbsp; Build-vs-buy-vs-fine-tune LLM strategy with full TCO framing
-                </p>
-            </div>
-
-            <!-- Global footprint strip -->
-            <div class="mt-10 pt-8" style="border-top:1px solid rgba(201,160,62,0.1);">
-                <p class="text-xs uppercase tracking-widest font-semibold mb-4" style="color:#475569;">
-                    Global Footprint &nbsp;·&nbsp; Lived &amp; worked across 7 countries
-                </p>
-                <div class="flex flex-wrap gap-x-0 gap-y-2">
-                    <span class="global-loc">🇮🇳 India</span>
-                    <span class="global-sep">·</span>
-                    <span class="global-loc">🇬🇧 London, United Kingdom</span>
-                    <span class="global-sep">·</span>
-                    <span class="global-loc">🇫🇷 Paris, France</span>
-                    <span class="global-sep">·</span>
-                    <span class="global-loc">🇸🇪 Stockholm, Sweden</span>
-                    <span class="global-sep">·</span>
-                    <span class="global-loc">🇫🇮 Helsinki, Finland</span>
-                    <span class="global-sep">·</span>
-                    <span class="global-loc">🇨🇦 Vancouver, Canada</span>
-                    <span class="global-sep">·</span>
-                    <span class="global-loc">🇺🇸 United States</span>
-                </div>
-            </div>
+    <footer>
+      <div class="wrap footer-content">
+        <span>Vipul Kumar · Executive AI Leadership &amp; Architecture</span>
+        <div class="footer-links">
+          <a href="mailto:vk@vkdesignlabs.com">Email</a>
+          <a href="https://linkedin.com/in/vipulk" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/vipul9811kumar" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
-        <div class="md:col-span-2 reveal">
-
-            <!-- Headshot -->
-            <div class="mb-6 flex justify-center md:justify-start">
-                <div class="relative">
-                    <!-- gold ring -->
-                    <div class="absolute -inset-1 rounded-2xl"
-                         style="background:linear-gradient(135deg, rgba(201,160,62,0.5), rgba(201,160,62,0.1), rgba(201,160,62,0.4)); z-index:0;"></div>
-                    <img src="5fbcf0fa-64d6-439f-a078-b612ef3c19f1.JPG"
-                         alt="Vipul Kumar"
-                         class="relative rounded-2xl object-cover object-top w-full"
-                         style="max-height:320px; z-index:1;
-                                filter: brightness(0.95) contrast(1.05);
-                                box-shadow: 0 20px 50px rgba(0,0,0,0.6);">
-                </div>
-            </div>
-
-            <!-- Stat grid -->
-            <div class="grid grid-cols-2 gap-3">
-                <div class="card rounded-xl p-5 text-center">
-                    <div class="text-2xl font-black gold-text mb-1">25+</div>
-                    <div class="text-xs uppercase tracking-wider" style="color:#475569;">Years in Tech</div>
-                </div>
-                <div class="card rounded-xl p-5 text-center">
-                    <div class="text-2xl font-black gold-text mb-1">4</div>
-                    <div class="text-xs uppercase tracking-wider" style="color:#475569;">Live AI Products</div>
-                </div>
-                <div class="card rounded-xl p-5 text-center">
-                    <div class="text-2xl font-black gold-text mb-1">$50M+</div>
-                    <div class="text-xs uppercase tracking-wider" style="color:#475569;">Programs Delivered</div>
-                </div>
-                <div class="card rounded-xl p-5 text-center">
-                    <div class="text-2xl font-black gold-text mb-1">40+</div>
-                    <div class="text-xs uppercase tracking-wider" style="color:#475569;">Engineers Led</div>
-                </div>
-                <div class="col-span-2 card rounded-xl p-5">
-                    <div class="font-bold text-xs uppercase tracking-wider mb-3" style="color:var(--gold);">Specializations</div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="chip text-xs px-2 py-1 rounded-md">Agentic AI</span>
-                        <span class="chip text-xs px-2 py-1 rounded-md">RAG Architecture</span>
-                        <span class="chip text-xs px-2 py-1 rounded-md">Industrial IoT</span>
-                        <span class="chip text-xs px-2 py-1 rounded-md">Data Lakehouse</span>
-                        <span class="chip text-xs px-2 py-1 rounded-md">MLOps</span>
-                        <span class="chip text-xs px-2 py-1 rounded-md">AI Governance</span>
-                        <span class="chip text-xs px-2 py-1 rounded-md">FinOps</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<div class="gold-divider max-w-6xl mx-auto opacity-30"></div>
-
-<!-- ── EXPERIENCE ────────────────────────────────────────────────────────────── -->
-<section id="experience" class="py-28 px-6" style="background:#07090e;">
-    <div class="max-w-3xl mx-auto">
-        <div class="text-center mb-16 reveal">
-            <p class="section-label mb-3">Career</p>
-            <h2 class="serif text-4xl md:text-5xl font-black" style="color:#f1f5f9;">Experience</h2>
-            <div class="gold-divider w-16 mx-auto mt-5"></div>
-        </div>
-
-        <div class="relative pl-10 timeline space-y-7">
-
-            <div class="reveal relative">
-                <div class="absolute -left-[41px] top-5 w-4 h-4 rounded-full border-2"
-                     style="background:var(--gold); border-color:#07090e; box-shadow:0 0 12px rgba(201,160,62,0.4);"></div>
-                <div class="card rounded-xl p-7">
-                    <div class="flex flex-wrap justify-between items-start gap-2 mb-1">
-                        <h3 class="text-lg font-bold" style="color:#f1f5f9;">Chief AI Officer</h3>
-                        <span class="text-xs px-3 py-1 rounded-full" style="background:rgba(201,160,62,0.08); color:var(--gold);">2026 – Present</span>
-                    </div>
-                    <p class="text-sm font-semibold mb-3" style="color:var(--gold);">Ferfier Technologies</p>
-                    <div class="space-y-2 text-sm">
-                        <div class="flex gap-3 items-start" style="color:#64748b;"><span class="flex-shrink-0 font-bold" style="color:var(--gold);">→</span> Own end-to-end AI strategy and roadmap, translating board-level priorities into a prioritized, ROI-driven execution plan.</div>
-                        <div class="flex gap-3 items-start" style="color:#64748b;"><span class="flex-shrink-0 font-bold" style="color:var(--gold);">→</span> Lead build-vs-buy and vendor decisions across the AI stack, balancing speed, cost, and production-grade reliability.</div>
-                        <div class="flex gap-3 items-start" style="color:#64748b;"><span class="flex-shrink-0 font-bold" style="color:var(--gold);">→</span> Drive high-value use cases from concept into pilots in production, partnering with engineering and business leaders.</div>
-                        <div class="flex gap-3 items-start" style="color:#64748b;"><span class="flex-shrink-0 font-bold" style="color:var(--gold);">→</span> Stand up AI governance, risk, and team upskilling so the organization's AI capability outlasts the engagement.</div>
-                        <div class="flex gap-3 items-start" style="color:#64748b;"><span class="flex-shrink-0 font-bold" style="color:var(--gold);">→</span> Serve as senior AI owner and advisor to the CEO and leadership team — the bridge between vision and what actually ships.</div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="reveal relative">
-                <div class="absolute -left-[41px] top-5 w-4 h-4 rounded-full border-2"
-                     style="background:#374151; border-color:#07090e;"></div>
-                <div class="card rounded-xl p-7">
-                    <div class="flex flex-wrap justify-between items-start gap-2 mb-1">
-                        <h3 class="text-lg font-bold" style="color:#f1f5f9;">Founder &amp; Senior AI Data Architect</h3>
-                        <span class="text-xs px-3 py-1 rounded-full" style="background:rgba(201,160,62,0.06); color:#64748b;">2023 – Present</span>
-                    </div>
-                    <p class="text-sm font-semibold mb-3" style="color:var(--gold);">VKDesignLabs — Enterprise AI Consulting</p>
-                    <p class="text-sm leading-relaxed" style="color:#64748b;">
-                        Designs end-to-end AI operating systems for industrial and critical infrastructure enterprises.
-                        Leads engagements of 10–15 data engineers across $5M–$50M+ programs on Azure and GCP.
-                        Shipped four production AI products. Achieved 40–60% productivity gains and 30–60% faster
-                        decision cycles across manufacturing, energy, and logistics. 20–30% cloud AI cost reduction via FinOps.
-                    </p>
-                </div>
-            </div>
-
-            <div class="reveal relative">
-                <div class="absolute -left-[41px] top-5 w-4 h-4 rounded-full border-2"
-                     style="background:#374151; border-color:#07090e;"></div>
-                <div class="card rounded-xl p-7">
-                    <div class="flex flex-wrap justify-between items-start gap-2 mb-1">
-                        <h3 class="text-lg font-bold" style="color:#f1f5f9;">Global Practice Director — Product &amp; Technology Innovation</h3>
-                        <span class="text-xs px-3 py-1 rounded-full" style="background:rgba(201,160,62,0.06); color:#64748b;">2021 – 2023</span>
-                    </div>
-                    <p class="text-sm font-semibold mb-3" style="color:var(--gold);">Birlasoft</p>
-                    <p class="text-sm leading-relaxed" style="color:#64748b;">
-                        Led global AI/ML innovation labs with 40+ engineers across India, US, and UK. Generated $15M+
-                        in new practice revenue. Architected AI platforms serving 10M+ daily transactions. Directed
-                        cloud modernization of 1,000+ workloads — $4M+ annual savings. Closed $30M+ in multi-year AI
-                        engagements with Fortune 500 CXOs.
-                    </p>
-                </div>
-            </div>
-
-            <div class="reveal relative">
-                <div class="absolute -left-[41px] top-5 w-4 h-4 rounded-full border-2"
-                     style="background:#374151; border-color:#07090e;"></div>
-                <div class="card rounded-xl p-7">
-                    <div class="flex flex-wrap justify-between items-start gap-2 mb-1">
-                        <h3 class="text-lg font-bold" style="color:#f1f5f9;">Innovation &amp; Systems Architect — Industrial AI</h3>
-                        <span class="text-xs px-3 py-1 rounded-full" style="background:rgba(201,160,62,0.06); color:#64748b;">2019 – 2021</span>
-                    </div>
-                    <p class="text-sm font-semibold mb-3" style="color:var(--gold);">Birlasoft</p>
-                    <p class="text-sm leading-relaxed" style="color:#64748b;">
-                        Architected Industrial IoT sensor fusion platforms processing 2TB+/day across 5 regulated
-                        manufacturing plants on 3 continents. Computer vision defect detection: 25%+ accuracy improvement,
-                        $8M/year quality-cost reduction. Sub-50ms edge inference across 200+ nodes.
-                    </p>
-                </div>
-            </div>
-
-            <div class="reveal relative">
-                <div class="absolute -left-[41px] top-5 w-4 h-4 rounded-full border-2"
-                     style="background:#374151; border-color:#07090e;"></div>
-                <div class="card rounded-xl p-7">
-                    <div class="flex flex-wrap justify-between items-start gap-2 mb-1">
-                        <h3 class="text-lg font-bold" style="color:#f1f5f9;">Product Owner — Enterprise AR/VR &amp; Wearables</h3>
-                        <span class="text-xs px-3 py-1 rounded-full" style="background:rgba(201,160,62,0.06); color:#64748b;">2014 – 2018</span>
-                    </div>
-                    <p class="text-sm font-semibold mb-3" style="color:var(--gold);">KPIT Technologies</p>
-                    <p class="text-sm leading-relaxed" style="color:#64748b;">
-                        Incubated and scaled enterprise AR/VR and wearable computing platform from 0 to $12M ARR
-                        across 15+ global industrial clients. AI-assisted field maintenance reduced MTTR by 40%.
-                        92% gross retention on per-device SaaS model.
-                    </p>
-                </div>
-            </div>
-
-            <div class="reveal relative">
-                <div class="absolute -left-[41px] top-5 w-4 h-4 rounded-full border-2"
-                     style="background:#1f2937; border-color:#07090e;"></div>
-                <div class="card rounded-xl p-7" style="border-color:rgba(201,160,62,0.06);">
-                    <div class="flex flex-wrap justify-between items-start gap-2 mb-4">
-                        <h3 class="text-base font-bold" style="color:#94a3b8;">Earlier Leadership</h3>
-                        <span class="text-xs px-3 py-1 rounded-full" style="background:rgba(255,255,255,0.03); color:#475569;">2000 – 2014</span>
-                    </div>
-                    <div class="space-y-2.5">
-                        <div class="flex justify-between text-sm"><span style="color:#64748b;">CTO / SVP — <span style="color:#475569;">GEPL Capital</span></span><span style="color:#374151;">2010–2014</span></div>
-                        <div class="flex justify-between text-sm"><span style="color:#64748b;">SVP Technology — <span style="color:#475569;">Anand Rathi Securities</span></span><span style="color:#374151;">2007–2010</span></div>
-                        <div class="flex justify-between text-sm"><span style="color:#64748b;">Senior Architect — <span style="color:#475569;">Synechron</span></span><span style="color:#374151;">2004–2007</span></div>
-                        <div class="flex justify-between text-sm"><span style="color:#64748b;">Systems Engineer — <span style="color:#475569;">KPIT / IPCS</span></span><span style="color:#374151;">2000–2004</span></div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-
-        <!-- Education -->
-        <div class="mt-14 reveal">
-            <p class="section-label mb-5">Education</p>
-            <div class="grid sm:grid-cols-2 gap-4">
-                <div class="card rounded-xl p-5">
-                    <p class="font-semibold text-sm" style="color:#e2e8f0;">MBA, International Business</p>
-                    <p class="text-sm mt-1" style="color:#475569;">Symbiosis University, India</p>
-                </div>
-                <div class="card rounded-xl p-5">
-                    <p class="font-semibold text-sm" style="color:#e2e8f0;">B.E., Electrical &amp; Electronics Engineering</p>
-                    <p class="text-sm mt-1" style="color:#475569;">Bangalore University, India</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<div class="gold-divider max-w-6xl mx-auto opacity-30"></div>
-
-<!-- ── BEYOND WORK ────────────────────────────────────────────────────────────── -->
-<section id="beyond" class="py-28 px-6 max-w-6xl mx-auto">
-    <div class="text-center mb-16 reveal">
-        <p class="section-label mb-3">Beyond Work</p>
-        <h2 class="serif text-4xl md:text-5xl font-black" style="color:#f1f5f9;">The Person Behind the Architect</h2>
-        <div class="gold-divider w-16 mx-auto mt-5"></div>
-    </div>
-
-    <div class="grid md:grid-cols-3 gap-6 mb-10">
-
-        <div class="card reveal rounded-2xl p-7">
-            <div class="text-3xl mb-4">🏛️</div>
-            <h3 class="text-lg font-bold mb-3" style="color:#f1f5f9;">The 2008 Lesson</h3>
-            <p class="text-sm leading-relaxed" style="color:#64748b;">
-                I was the youngest CTO at one of India's top corporate finance firms. Then my sponsor left,
-                I honoured a loyalty the organisation had already decided to punish — and I lost the role.
-                Not through confrontation. Through a series of quiet, invisible moves I only understood in hindsight.
-                That experience became the foundation of everything I've built since.
-            </p>
-        </div>
-
-        <div class="card reveal rounded-2xl p-7">
-            <div class="text-3xl mb-4">🏨</div>
-            <h3 class="text-lg font-bold mb-3" style="color:#f1f5f9;">Hospitality Entrepreneur</h3>
-            <p class="text-sm leading-relaxed" style="color:#64748b;">
-                Alongside my technology career, I built a self-funded hospitality brand from the ground up —
-                end-to-end: concept, identity, operations, team, and P&amp;L. No investors, no safety net.
-                Building something sustainable with your own capital teaches a discipline that no
-                corporate role can replicate. It's that founder instinct — and the community it served —
-                that became the foundation for RasoiLink.
-            </p>
-        </div>
-
-        <div class="card reveal rounded-2xl p-7">
-            <div class="text-3xl mb-4">🌏</div>
-            <h3 class="text-lg font-bold mb-3" style="color:#f1f5f9;">Two Worlds, One Lens</h3>
-            <p class="text-sm leading-relaxed" style="color:#64748b;">
-                Raised in India, building in America — across capital markets in Mumbai, manufacturing plants
-                on three continents, and startup offices in Orange County. That dual vantage point shapes
-                every platform I design: systems that work for real people, in their language,
-                under real-world pressure.
-            </p>
-        </div>
-
-    </div>
-
-    <!-- Book section — full-width hero strip -->
-    <div class="reveal rounded-2xl overflow-hidden" style="background:linear-gradient(135deg, #07060e 0%, #0d0c05 50%, #080610 100%); border:1px solid rgba(201,160,62,0.2);">
-
-        <!-- Top label bar -->
-        <div class="px-8 pt-7 pb-4 flex items-center gap-4" style="border-bottom:1px solid rgba(201,160,62,0.08);">
-            <span class="section-label">Forthcoming Book</span>
-            <div class="flex-1 h-px" style="background:rgba(201,160,62,0.1);"></div>
-            <span class="text-xs" style="color:#334155;">A book by Vipul Kumar &nbsp;·&nbsp; Coming Soon</span>
-        </div>
-
-        <!-- Main grid: content left, 3D mockup right -->
-        <div class="grid md:grid-cols-5 gap-0">
-
-            <!-- LEFT — content -->
-            <div class="md:col-span-3 p-8 md:p-10 flex flex-col justify-center">
-
-                <h3 class="serif text-4xl md:text-5xl font-black mb-2 leading-tight" style="color:#f1f5f9;">
-                    The Invisible Game
-                </h3>
-                <p class="text-sm font-medium mb-8" style="color:var(--gold);">
-                    The unwritten rules of corporate power that MBAs never teach you
-                </p>
-
-                <!-- Pull quote -->
-                <blockquote class="border-l-2 pl-5 mb-8 italic text-lg leading-relaxed"
-                            style="border-color:var(--gold); color:#cbd5e1;">
-                    "You were hired for your skills. You'll be fired for your politics.
-                    And you'll succeed only when you master both."
-                </blockquote>
-
-                <p class="text-sm leading-relaxed mb-8" style="color:#64748b;">
-                    Every organisation runs two companies simultaneously — the org chart you can see,
-                    and the influence map no one draws. After 30 years across tech, strategy, and finance,
-                    Vipul Kumar has decoded the invisible one. This book maps it for the first time —
-                    with real war stories, no jargon, and three frameworks that actually work.
-                </p>
-
-                <!-- Three maps -->
-                <div class="space-y-3 mb-8">
-                    <div class="flex gap-3 items-start">
-                        <span class="text-xs font-bold px-2 py-0.5 rounded flex-shrink-0 mt-0.5"
-                              style="background:rgba(201,160,62,0.12); color:var(--gold);">Map 1</span>
-                        <p class="text-sm" style="color:#64748b;"><strong style="color:#94a3b8;">The Org Chart</strong> — who is accountable. Almost no one who is influential.</p>
-                    </div>
-                    <div class="flex gap-3 items-start">
-                        <span class="text-xs font-bold px-2 py-0.5 rounded flex-shrink-0 mt-0.5"
-                              style="background:rgba(201,160,62,0.12); color:var(--gold);">Map 2</span>
-                        <p class="text-sm" style="color:#64748b;"><strong style="color:#94a3b8;">The Influence Map</strong> — whose two sentences determine the outcome before the meeting starts.</p>
-                    </div>
-                    <div class="flex gap-3 items-start">
-                        <span class="text-xs font-bold px-2 py-0.5 rounded flex-shrink-0 mt-0.5"
-                              style="background:rgba(201,160,62,0.12); color:var(--gold);">Map 3</span>
-                        <p class="text-sm" style="color:#64748b;"><strong style="color:#94a3b8;">The Loyalty Map</strong> — the most dangerous one to misread, as 2008 taught me firsthand.</p>
-                    </div>
-                </div>
-
-                <!-- Article links -->
-                <div class="mb-8">
-                    <p class="text-xs uppercase tracking-wider font-semibold mb-3" style="color:#475569;">Read the Series on LinkedIn</p>
-                    <div class="space-y-2">
-                        <a href="https://www.linkedin.com/pulse/day-i-learned-org-chart-lie-vipul-kumar-0hzle/?trackingId=E29tNjdRQWyDiTiuJUrPeg%3D%3D"
-                           target="_blank" rel="noopener"
-                           class="flex items-center justify-between rounded-lg px-4 py-3 text-sm transition-all group"
-                           style="background:rgba(201,160,62,0.05); border:1px solid rgba(201,160,62,0.12);">
-                            <span><span class="text-xs font-bold mr-2" style="color:var(--gold);">01</span><span style="color:#94a3b8;">The day I learned the org chart is a lie</span></span>
-                            <span style="color:var(--gold);" class="opacity-50 group-hover:opacity-100 transition-opacity">↗</span>
-                        </a>
-                        <a href="https://www.linkedin.com/pulse/invisible-game-series-ended-six-years-work-three-meetings-kumar-asnge/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BB3btUYX9TKqj%2B4Uz1ullBA%3D%3D"
-                           target="_blank" rel="noopener"
-                           class="flex items-center justify-between rounded-lg px-4 py-3 text-sm transition-all group"
-                           style="background:rgba(201,160,62,0.05); border:1px solid rgba(201,160,62,0.12);">
-                            <span><span class="text-xs font-bold mr-2" style="color:var(--gold);">02</span><span style="color:#94a3b8;">Every organisation has three power maps. Most know one.</span></span>
-                            <span style="color:var(--gold);" class="opacity-50 group-hover:opacity-100 transition-opacity">↗</span>
-                        </a>
-                        <a href="https://www.linkedin.com/pulse/dear-gen-z-game-hasnt-changed-only-speed-has-vipul-kumar-xyjle/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BB3btUYX9TKqj%2B4Uz1ullBA%3D%3D"
-                           target="_blank" rel="noopener"
-                           class="flex items-center justify-between rounded-lg px-4 py-3 text-sm transition-all group"
-                           style="background:rgba(201,160,62,0.05); border:1px solid rgba(201,160,62,0.12);">
-                            <span><span class="text-xs font-bold mr-2" style="color:var(--gold);">03</span><span style="color:#94a3b8;">Dear Gen Z: the game hasn't changed. Only the speed has.</span></span>
-                            <span style="color:var(--gold);" class="opacity-50 group-hover:opacity-100 transition-opacity">↗</span>
-                        </a>
-                    </div>
-                </div>
-
-                <div class="flex flex-wrap gap-3">
-                    <span class="chip text-xs px-3 py-1.5 rounded-full">Work in Progress</span>
-                    <span class="chip text-xs px-3 py-1.5 rounded-full">Leadership &amp; Strategy</span>
-                    <span class="chip text-xs px-3 py-1.5 rounded-full">For Gen Z &amp; Senior Leaders</span>
-                </div>
-            </div>
-
-            <!-- RIGHT — 3D mockup -->
-            <div class="md:col-span-2 flex items-center justify-center p-6 md:p-0 relative overflow-hidden">
-                <!-- ambient glow behind mockup -->
-                <div class="absolute inset-0 pointer-events-none"
-                     style="background:radial-gradient(ellipse at center, rgba(201,160,62,0.07) 0%, transparent 70%);"></div>
-                <img src="book_3d_mockup_table.png"
-                     alt="The Invisible Game — 3D Book Mockup"
-                     class="relative z-10 w-full max-w-sm md:max-w-none object-contain"
-                     style="filter: drop-shadow(0 30px 60px rgba(0,0,0,0.8));
-                            transition: transform 0.4s ease;
-                            transform: perspective(800px) rotateY(-2deg);"
-                     onmouseover="this.style.transform='perspective(800px) rotateY(0deg) translateY(-6px)'"
-                     onmouseout="this.style.transform='perspective(800px) rotateY(-2deg) translateY(0)'"
-                >
-            </div>
-        </div>
-    </div>
-</section>
-
-<div class="gold-divider max-w-6xl mx-auto opacity-30"></div>
-
-<!-- ── WAYS TO WORK WITH ME ───────────────────────────────────────────────────── -->
-<section id="contact" class="py-28 px-6" style="background:#07090e;">
-    <div class="max-w-6xl mx-auto">
-
-        <div class="text-center mb-16 reveal">
-            <p class="section-label mb-3">Engagement</p>
-            <h2 class="serif text-4xl md:text-5xl font-black" style="color:#f1f5f9;">Ways to Work With Me</h2>
-            <div class="gold-divider w-16 mx-auto mt-5"></div>
-            <p class="mt-5 max-w-xl mx-auto" style="color:#64748b;">
-                Three distinct engagement models. Choose what fits your stage and problem.
-            </p>
-        </div>
-
-        <!-- Three offering cards -->
-        <div class="grid md:grid-cols-3 gap-6 mb-16 reveal">
-
-            <div class="card rounded-2xl p-8">
-                <div class="w-12 h-12 rounded-xl flex items-center justify-center text-xl mb-5"
-                     style="background:rgba(201,160,62,0.1); border:1px solid rgba(201,160,62,0.2);">🎯</div>
-                <h3 class="text-xl font-bold mb-1" style="color:#f1f5f9;">Fractional CTO</h3>
-                <p class="text-xs uppercase tracking-wider font-semibold mb-4" style="color:var(--gold);">Series A · Series B Startups</p>
-                <p class="text-sm leading-relaxed mb-6" style="color:#64748b;">
-                    Embedded part-time CTO for AI-first startups that need senior architecture leadership without a full-time hire.
-                    Own the AI strategy, lead the engineering team, and build toward a production-grade platform — without the overhead.
-                </p>
-                <div class="flex flex-wrap gap-2">
-                    <span class="chip text-xs px-3 py-1 rounded-full">Retainer model</span>
-                    <span class="chip text-xs px-3 py-1 rounded-full">3–6 month minimum</span>
-                </div>
-            </div>
-
-            <div class="card rounded-2xl p-8">
-                <div class="w-12 h-12 rounded-xl flex items-center justify-center text-xl mb-5"
-                     style="background:rgba(201,160,62,0.1); border:1px solid rgba(201,160,62,0.2);">🏛️</div>
-                <h3 class="text-xl font-bold mb-1" style="color:#f1f5f9;">AI Transformation Advisory</h3>
-                <p class="text-xs uppercase tracking-wider font-semibold mb-4" style="color:var(--gold);">Enterprise · Fortune 500</p>
-                <p class="text-sm leading-relaxed mb-6" style="color:#64748b;">
-                    Programme-level AI transformation leadership for enterprises moving from pilot to production.
-                    CXO engagement, reference architecture design, and phased delivery across Azure and GCP.
-                </p>
-                <div class="flex flex-wrap gap-2">
-                    <span class="chip text-xs px-3 py-1 rounded-full">Multi-year scope</span>
-                    <span class="chip text-xs px-3 py-1 rounded-full">$5M–$15M+ programmes</span>
-                </div>
-            </div>
-
-            <div class="card rounded-2xl p-8">
-                <div class="w-12 h-12 rounded-xl flex items-center justify-center text-xl mb-5"
-                     style="background:rgba(201,160,62,0.1); border:1px solid rgba(201,160,62,0.2);">🔬</div>
-                <h3 class="text-xl font-bold mb-1" style="color:#f1f5f9;">Architecture Diagnostic</h3>
-                <p class="text-xs uppercase tracking-wider font-semibold mb-4" style="color:var(--gold);">Fixed-Fee · Phase 0</p>
-                <p class="text-sm leading-relaxed mb-6" style="color:#64748b;">
-                    A structured 2-week readiness assessment using the 5×5×5 Business / Data / Org scoring framework.
-                    Delivers a go/no-go decision, a prioritised gap list, and a phased build roadmap — before you commit to a full programme.
-                </p>
-                <div class="flex flex-wrap gap-2">
-                    <span class="chip text-xs px-3 py-1 rounded-full">2-week sprint</span>
-                    <span class="chip text-xs px-3 py-1 rounded-full">Fixed fee</span>
-                    <span class="chip text-xs px-3 py-1 rounded-full">Clear deliverable</span>
-                </div>
-            </div>
-        </div>
-
-        <!-- Inquiry form -->
-        <div class="grid md:grid-cols-5 gap-10 items-start reveal mb-24">
-
-            <div class="md:col-span-2">
-                <h3 class="serif text-3xl font-black mb-4 leading-tight" style="color:#f1f5f9;">Start the<br>conversation</h3>
-                <p class="text-sm leading-relaxed mb-6" style="color:#64748b;">
-                    Fill in the form and I'll respond within 24 hours. Prefer to talk first?
-                    <a href="https://cal.com/vipul_kumar/discovery-call" target="_blank" rel="noopener"
-                       style="color:var(--gold);">Book a 30-min discovery call ↗</a>
-                </p>
-                <div class="space-y-3 text-sm" style="color:#475569;">
-                    <div class="flex gap-3"><span style="color:var(--gold);">→</span> Response within 24 hours</div>
-                    <div class="flex gap-3"><span style="color:var(--gold);">→</span> No obligation, no sales pitch</div>
-                    <div class="flex gap-3"><span style="color:var(--gold);">→</span> Phase 0 scoping call if it's a fit</div>
-                </div>
-            </div>
-
-            <div class="md:col-span-3">
-                <form id="inquiry-form" class="card rounded-2xl p-8 space-y-5">
-
-                    <div class="grid sm:grid-cols-2 gap-5">
-                        <div>
-                            <label class="block text-xs uppercase tracking-wider font-semibold mb-2" style="color:#475569;">Name *</label>
-                            <input type="text" name="name" required placeholder="Your name"
-                                   class="w-full px-4 py-3 rounded-xl text-sm outline-none"
-                                   style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); color:#e2e8f0; transition:border-color 0.2s;"
-                                   onfocus="this.style.borderColor='rgba(201,160,62,0.4)'"
-                                   onblur="this.style.borderColor='rgba(255,255,255,0.08)'">
-                        </div>
-                        <div>
-                            <label class="block text-xs uppercase tracking-wider font-semibold mb-2" style="color:#475569;">Email *</label>
-                            <input type="email" name="email" required placeholder="you@company.com"
-                                   class="w-full px-4 py-3 rounded-xl text-sm outline-none"
-                                   style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); color:#e2e8f0; transition:border-color 0.2s;"
-                                   onfocus="this.style.borderColor='rgba(201,160,62,0.4)'"
-                                   onblur="this.style.borderColor='rgba(255,255,255,0.08)'">
-                        </div>
-                    </div>
-
-                    <div class="grid sm:grid-cols-2 gap-5">
-                        <div>
-                            <label class="block text-xs uppercase tracking-wider font-semibold mb-2" style="color:#475569;">Phone</label>
-                            <input type="tel" name="phone" placeholder="+1 (000) 000-0000"
-                                   class="w-full px-4 py-3 rounded-xl text-sm outline-none"
-                                   style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); color:#e2e8f0; transition:border-color 0.2s;"
-                                   onfocus="this.style.borderColor='rgba(201,160,62,0.4)'"
-                                   onblur="this.style.borderColor='rgba(255,255,255,0.08)'">
-                        </div>
-                        <div>
-                            <label class="block text-xs uppercase tracking-wider font-semibold mb-2" style="color:#475569;">Company</label>
-                            <input type="text" name="company" placeholder="Company name"
-                                   class="w-full px-4 py-3 rounded-xl text-sm outline-none"
-                                   style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); color:#e2e8f0; transition:border-color 0.2s;"
-                                   onfocus="this.style.borderColor='rgba(201,160,62,0.4)'"
-                                   onblur="this.style.borderColor='rgba(255,255,255,0.08)'">
-                        </div>
-                    </div>
-
-                    <div class="grid sm:grid-cols-2 gap-5">
-                        <div>
-                            <label class="block text-xs uppercase tracking-wider font-semibold mb-2" style="color:#475569;">Engagement type *</label>
-                            <select name="inquiryType" required
-                                    class="w-full px-4 py-3 rounded-xl text-sm outline-none appearance-none cursor-pointer"
-                                    style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); color:#e2e8f0; transition:border-color 0.2s;"
-                                    onfocus="this.style.borderColor='rgba(201,160,62,0.4)'"
-                                    onblur="this.style.borderColor='rgba(255,255,255,0.08)'">
-                                <option value="" disabled selected style="background:#0d1117; color:#64748b;">Select type…</option>
-                                <option value="Fractional CTO"              style="background:#0d1117;">Fractional CTO</option>
-                                <option value="AI Transformation Advisory"  style="background:#0d1117;">AI Transformation Advisory</option>
-                                <option value="Architecture Diagnostic"     style="background:#0d1117;">Architecture Diagnostic (Phase 0)</option>
-                                <option value="Other"                       style="background:#0d1117;">Other</option>
-                            </select>
-                        </div>
-                        <div>
-                            <label class="block text-xs uppercase tracking-wider font-semibold mb-2" style="color:#475569;">Monthly budget</label>
-                            <select name="budget"
-                                    class="w-full px-4 py-3 rounded-xl text-sm outline-none appearance-none cursor-pointer"
-                                    style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); color:#e2e8f0; transition:border-color 0.2s;"
-                                    onfocus="this.style.borderColor='rgba(201,160,62,0.4)'"
-                                    onblur="this.style.borderColor='rgba(255,255,255,0.08)'">
-                                <option value="" disabled selected style="background:#0d1117; color:#64748b;">Select range…</option>
-                                <option value="Under $10K/mo"  style="background:#0d1117;">Under $10K/mo</option>
-                                <option value="$10–20K/mo"     style="background:#0d1117;">$10–20K/mo</option>
-                                <option value="$20K+/mo"       style="background:#0d1117;">$20K+/mo</option>
-                                <option value="Not sure"       style="background:#0d1117;">Not sure yet</option>
-                            </select>
-                        </div>
-                    </div>
-
-                    <div>
-                        <label class="block text-xs uppercase tracking-wider font-semibold mb-2" style="color:#475569;">What are you trying to solve?</label>
-                        <textarea name="message" rows="4" placeholder="Brief description of your challenge, timeline, and what success looks like…"
-                                  class="w-full px-4 py-3 rounded-xl text-sm outline-none resize-none"
-                                  style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); color:#e2e8f0; transition:border-color 0.2s;"
-                                  onfocus="this.style.borderColor='rgba(201,160,62,0.4)'"
-                                  onblur="this.style.borderColor='rgba(255,255,255,0.08)'"></textarea>
-                    </div>
-
-                    <div style="position:absolute; left:-9999px; top:-9999px; height:0; width:0; overflow:hidden;" aria-hidden="true">
-                        <label for="inquiry-website">Leave this field empty</label>
-                        <input type="text" id="inquiry-website" name="website" tabindex="-1" autocomplete="off">
-                    </div>
-
-                    <button type="submit" id="submit-btn"
-                            class="w-full py-4 rounded-xl font-bold text-sm transition-all hover:opacity-90"
-                            style="background:var(--gold); color:#06090f;">
-                        Send Inquiry
-                    </button>
-                    <div id="form-msg" class="hidden text-sm text-center py-3 px-4 rounded-xl"></div>
-                </form>
-            </div>
-        </div>
-
-        <!-- Divider before coaching -->
-        <div class="gold-divider opacity-20 mb-24"></div>
-
-        <!-- Mock2Momentum -->
-        <div id="coaching" class="reveal">
-
-            <!-- Header strip -->
-            <div class="rounded-2xl p-8 mb-10 text-center" style="background:linear-gradient(135deg, #070c14 0%, #0a0e18 100%); border:1px solid rgba(201,160,62,0.2);">
-                <p class="section-label mb-3">Free · No Obligation · 1–2 Slots Per Day</p>
-                <h3 class="serif text-4xl md:text-5xl font-black mb-3" style="color:#f1f5f9;">Mock2Momentum</h3>
-                <p class="text-base font-medium mb-4" style="color:var(--gold);">A brotherly mock interview for IT professionals preparing for AI roles</p>
-                <p class="max-w-2xl mx-auto text-sm leading-relaxed" style="color:#64748b;">
-                    If you've been laid off or are navigating the shift from traditional IT to AI roles — and not sure where you stand —
-                    this is for you. A free, honest 30-minute conversation: resume review, mock interview, and a clear direction on what to focus on next.
-                    No pitch. No charge. Just real guidance from someone who's been on both sides of the table.
-                </p>
-            </div>
-
-            <div class="grid md:grid-cols-5 gap-10 items-start">
-
-                <!-- Left: what you get + intake form -->
-                <div class="md:col-span-2 space-y-6">
-                    <div>
-                        <p class="text-xs uppercase tracking-wider font-semibold mb-4" style="color:var(--gold);">What happens in 30 minutes</p>
-                        <div class="space-y-3 text-sm">
-                            <div class="flex gap-3 items-start" style="color:#64748b;"><span class="flex-shrink-0 font-bold" style="color:var(--gold);">01</span> Resume review against real AI job requirements</div>
-                            <div class="flex gap-3 items-start" style="color:#64748b;"><span class="flex-shrink-0 font-bold" style="color:var(--gold);">02</span> Mock interview — face it without fear</div>
-                            <div class="flex gap-3 items-start" style="color:#64748b;"><span class="flex-shrink-0 font-bold" style="color:var(--gold);">03</span> Honest assessment of where you stand vs. the market</div>
-                            <div class="flex gap-3 items-start" style="color:#64748b;"><span class="flex-shrink-0 font-bold" style="color:var(--gold);">04</span> Specific prep gaps and what to study next</div>
-                        </div>
-                    </div>
-                    <p class="text-xs leading-relaxed p-4 rounded-xl" style="color:#475569; background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.05);">
-                        Best for: IT managers, engineers, and architects with 8+ years of experience who are upskilling toward AI/ML, data engineering, or platform architecture roles.
-                    </p>
-                </div>
-
-                <!-- Right: intake form -->
-                <div class="md:col-span-3">
-                    <form id="coaching-form" class="card rounded-2xl p-8 space-y-5">
-                        <p class="text-xs uppercase tracking-wider font-semibold" style="color:var(--gold);">Step 1 — Tell me about yourself</p>
-                        <p class="text-xs" style="color:#475569;">After you submit, you'll get a link to pick your time slot.</p>
-
-                        <div class="grid sm:grid-cols-2 gap-5">
-                            <div>
-                                <label class="block text-xs uppercase tracking-wider font-semibold mb-2" style="color:#475569;">Name *</label>
-                                <input type="text" name="coachName" required placeholder="Your name"
-                                       class="w-full px-4 py-3 rounded-xl text-sm outline-none"
-                                       style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); color:#e2e8f0; transition:border-color 0.2s;"
-                                       onfocus="this.style.borderColor='rgba(201,160,62,0.4)'"
-                                       onblur="this.style.borderColor='rgba(255,255,255,0.08)'">
-                            </div>
-                            <div>
-                                <label class="block text-xs uppercase tracking-wider font-semibold mb-2" style="color:#475569;">Email *</label>
-                                <input type="email" name="coachEmail" required placeholder="you@email.com"
-                                       class="w-full px-4 py-3 rounded-xl text-sm outline-none"
-                                       style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); color:#e2e8f0; transition:border-color 0.2s;"
-                                       onfocus="this.style.borderColor='rgba(201,160,62,0.4)'"
-                                       onblur="this.style.borderColor='rgba(255,255,255,0.08)'">
-                            </div>
-                        </div>
-
-                        <div class="grid sm:grid-cols-2 gap-5">
-                            <div>
-                                <label class="block text-xs uppercase tracking-wider font-semibold mb-2" style="color:#475569;">Phone</label>
-                                <input type="tel" name="coachPhone" placeholder="+1 (000) 000-0000"
-                                       class="w-full px-4 py-3 rounded-xl text-sm outline-none"
-                                       style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); color:#e2e8f0; transition:border-color 0.2s;"
-                                       onfocus="this.style.borderColor='rgba(201,160,62,0.4)'"
-                                       onblur="this.style.borderColor='rgba(255,255,255,0.08)'">
-                            </div>
-                            <div>
-                                <label class="block text-xs uppercase tracking-wider font-semibold mb-2" style="color:#475569;">Years in IT</label>
-                                <input type="text" name="yearsExp" placeholder="e.g. 12 years"
-                                       class="w-full px-4 py-3 rounded-xl text-sm outline-none"
-                                       style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); color:#e2e8f0; transition:border-color 0.2s;"
-                                       onfocus="this.style.borderColor='rgba(201,160,62,0.4)'"
-                                       onblur="this.style.borderColor='rgba(255,255,255,0.08)'">
-                            </div>
-                        </div>
-
-                        <div class="grid sm:grid-cols-2 gap-5">
-                            <div>
-                                <label class="block text-xs uppercase tracking-wider font-semibold mb-2" style="color:#475569;">Current role *</label>
-                                <input type="text" name="currentRole" required placeholder="e.g. IT Manager"
-                                       class="w-full px-4 py-3 rounded-xl text-sm outline-none"
-                                       style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); color:#e2e8f0; transition:border-color 0.2s;"
-                                       onfocus="this.style.borderColor='rgba(201,160,62,0.4)'"
-                                       onblur="this.style.borderColor='rgba(255,255,255,0.08)'">
-                            </div>
-                            <div>
-                                <label class="block text-xs uppercase tracking-wider font-semibold mb-2" style="color:#475569;">Target AI role *</label>
-                                <input type="text" name="targetRole" required placeholder="e.g. AI/ML Engineer"
-                                       class="w-full px-4 py-3 rounded-xl text-sm outline-none"
-                                       style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); color:#e2e8f0; transition:border-color 0.2s;"
-                                       onfocus="this.style.borderColor='rgba(201,160,62,0.4)'"
-                                       onblur="this.style.borderColor='rgba(255,255,255,0.08)'">
-                            </div>
-                        </div>
-
-                        <div>
-                            <label class="block text-xs uppercase tracking-wider font-semibold mb-2" style="color:#475569;">Biggest preparation gap</label>
-                            <textarea name="prepGap" rows="3" placeholder="What do you feel least ready for? Where does your confidence drop?"
-                                      class="w-full px-4 py-3 rounded-xl text-sm outline-none resize-none"
-                                      style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); color:#e2e8f0; transition:border-color 0.2s;"
-                                      onfocus="this.style.borderColor='rgba(201,160,62,0.4)'"
-                                      onblur="this.style.borderColor='rgba(255,255,255,0.08)'"></textarea>
-                        </div>
-
-                        <div>
-                            <label class="block text-xs uppercase tracking-wider font-semibold mb-2" style="color:#475569;">LinkedIn URL (optional)</label>
-                            <input type="url" name="linkedin" placeholder="https://linkedin.com/in/yourprofile"
-                                   class="w-full px-4 py-3 rounded-xl text-sm outline-none"
-                                   style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); color:#e2e8f0; transition:border-color 0.2s;"
-                                   onfocus="this.style.borderColor='rgba(201,160,62,0.4)'"
-                                   onblur="this.style.borderColor='rgba(255,255,255,0.08)'">
-                        </div>
-
-                        <div style="position:absolute; left:-9999px; top:-9999px; height:0; width:0; overflow:hidden;" aria-hidden="true">
-                            <label for="coaching-website">Leave this field empty</label>
-                            <input type="text" id="coaching-website" name="coachWebsite" tabindex="-1" autocomplete="off">
-                        </div>
-
-                        <button type="submit" id="coaching-btn"
-                                class="w-full py-4 rounded-xl font-bold text-sm transition-all hover:opacity-90"
-                                style="background:var(--gold); color:#06090f;">
-                            Submit &amp; Pick a Time Slot →
-                        </button>
-                        <div id="coaching-msg" class="hidden text-sm text-center py-3 px-4 rounded-xl"></div>
-                    </form>
-                </div>
-            </div>
-        </div>
-
-        <!-- Bottom links -->
-        <div class="mt-20 pt-10 flex flex-wrap gap-6 justify-center items-center reveal" style="border-top:1px solid rgba(201,160,62,0.08);">
-            <a href="mailto:vk@vkdesignlabs.com" style="color:#e2bc6a;" class="text-sm font-medium hover:opacity-80 transition-opacity">vk@vkdesignlabs.com</a>
-            <span style="color:#1f2937;">·</span>
-            <a href="https://linkedin.com/in/vipulk" target="_blank" rel="noopener" style="color:#64748b;" class="text-sm hover:text-white transition-colors">LinkedIn ↗</a>
-            <span style="color:#1f2937;">·</span>
-            <a href="https://github.com/vipul9811kumar" target="_blank" rel="noopener" style="color:#64748b;" class="text-sm hover:text-white transition-colors">GitHub ↗</a>
-            <span style="color:#1f2937;">·</span>
-            <span class="text-sm" style="color:#334155;">Orange County, CA · Remote · Hybrid · On-site</span>
-        </div>
-
-    </div>
-</section>
-
-<!-- ── FOOTER ──────────────────────────────────────────────────────────────────── -->
-<footer style="border-top:1px solid rgba(201,160,62,0.1);" class="py-8 px-6">
-    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-sm" style="color:#334155;">
-        <span>© 2026 Vipul Kumar · VKDesignLabs</span>
-        <div class="flex gap-6">
-            <a href="https://kinetic-core.tech" target="_blank" class="hover:text-slate-400 transition-colors">Kinetic Core</a>
-            <a href="https://volt-ledger.com"   target="_blank" class="hover:text-slate-400 transition-colors">VoltLedger</a>
-            <a href="https://reskillio.com"      target="_blank" class="hover:text-slate-400 transition-colors">ReSkillio</a>
-            <a href="https://rasoilink.com"      target="_blank" class="hover:text-slate-400 transition-colors">RasoiLink</a>
-        </div>
-    </div>
-</footer>
-
-<script>
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-    }, { threshold: 0.08 });
-    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-    // Inquiry form
-    document.getElementById('inquiry-form').addEventListener('submit', async function(e) {
-        e.preventDefault();
-        const btn = document.getElementById('submit-btn');
-        const msg = document.getElementById('form-msg');
-        btn.textContent = 'Sending…';
-        btn.disabled = true;
-        msg.classList.add('hidden');
-        try {
-            const res = await fetch('/api/submit-inquiry', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({
-                    name:        this.name.value,
-                    email:       this.email.value,
-                    phone:       this.phone.value,
-                    company:     this.company.value,
-                    inquiryType: this.inquiryType.value,
-                    budget:      this.budget.value,
-                    message:     this.message.value,
-                    website:     this.website.value,
-                }),
-            });
-            if (res.ok) {
-                msg.textContent = "Thank you — I'll be in touch within 24 hours.";
-                msg.style.cssText = 'background:rgba(74,222,128,0.08); border:1px solid rgba(74,222,128,0.2); color:#4ade80;';
-                this.reset();
-            } else { throw new Error(); }
-        } catch {
-            msg.textContent = 'Something went wrong. Please email vk@vkdesignlabs.com directly.';
-            msg.style.cssText = 'background:rgba(248,113,113,0.08); border:1px solid rgba(248,113,113,0.2); color:#f87171;';
-        } finally {
-            btn.textContent = 'Send Inquiry';
-            btn.disabled = false;
-            msg.classList.remove('hidden');
-        }
-    });
-
-    // Mock2Momentum coaching form
-    document.getElementById('coaching-form').addEventListener('submit', async function(e) {
-        e.preventDefault();
-        const btn = document.getElementById('coaching-btn');
-        const msg = document.getElementById('coaching-msg');
-        btn.textContent = 'Submitting…';
-        btn.disabled = true;
-        msg.classList.add('hidden');
-        try {
-            const res = await fetch('/api/submit-coaching', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({
-                    name:        this.coachName.value,
-                    email:       this.coachEmail.value,
-                    phone:       this.coachPhone.value,
-                    yearsExp:    this.yearsExp.value,
-                    currentRole: this.currentRole.value,
-                    targetRole:  this.targetRole.value,
-                    prepGap:     this.prepGap.value,
-                    linkedin:    this.linkedin.value,
-                    coachWebsite: this.coachWebsite.value,
-                }),
-            });
-            if (res.ok) {
-                msg.innerHTML = '✓ Got it! <a href="https://cal.com/vipul_kumar/mock2momentum" target="_blank" style="color:#c9a03e; font-weight:700;">Click here to pick your time slot →</a>';
-                msg.style.cssText = 'background:rgba(74,222,128,0.08); border:1px solid rgba(74,222,128,0.2); color:#4ade80;';
-                btn.style.display = 'none';
-                this.reset();
-            } else { throw new Error(); }
-        } catch {
-            msg.textContent = 'Something went wrong. Please email vk@vkdesignlabs.com directly.';
-            msg.style.cssText = 'background:rgba(248,113,113,0.08); border:1px solid rgba(248,113,113,0.2); color:#f87171;';
-            btn.textContent = 'Submit & Pick a Time Slot →';
-            btn.disabled = false;
-        }
-        msg.classList.remove('hidden');
-    });
-
-    function toggleMobileMenu() {
-        const menu = document.getElementById('mobile-menu');
-        const hb1  = document.getElementById('hb1');
-        const hb2  = document.getElementById('hb2');
-        const hb3  = document.getElementById('hb3');
-        const isOpen = menu.style.maxHeight && menu.style.maxHeight !== '0px';
-        if (isOpen) {
-            menu.style.maxHeight = '0';
-            hb1.style.transform = '';
-            hb2.style.opacity   = '1';
-            hb3.style.transform = '';
-        } else {
-            menu.style.maxHeight = menu.scrollHeight + 'px';
-            hb1.style.transform = 'translateY(8px) rotate(45deg)';
-            hb2.style.opacity   = '0';
-            hb3.style.transform = 'translateY(-8px) rotate(-45deg)';
-        }
-    }
-</script>
-</body>
+      </div>
+    </footer>
+  </body>
 </html>

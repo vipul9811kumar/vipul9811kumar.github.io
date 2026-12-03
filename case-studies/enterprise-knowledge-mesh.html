@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="A governed knowledge-mesh reference build with department-level data ownership, access checks before generation, and source-cited answers."
+    >
+    <meta name="theme-color" content="#0E0E11">
+    <title>Governed Enterprise Knowledge Mesh | VKDesignLabs</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+    <meta property="og:image" content="https://vkdesignlabs.com/assets/og-image.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="../assets/brand-tokens.css">
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <nav class="nav wrap" aria-label="Main navigation">
+        <a class="wordmark" href="../index.html#home" aria-label="VKDesignLabs home"><img src="../assets/vk-lockup.svg" alt=""></a>
+        <div class="nav-links">
+          <a href="../index.html#approach">Approach</a>
+          <a href="index.html" aria-current="page">Case studies</a>
+          <a href="../index.html#insights">Insights</a>
+          <a href="../index.html#about">About</a>
+        </div>
+        <a class="nav-cta" href="../index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="case-hero" aria-labelledby="case-title">
+        <div class="wrap case-hero-grid">
+          <div>
+            <p class="case-breadcrumb"><a href="index.html">CASE STUDIES</a> / ENTERPRISE AI PLATFORMS</p>
+            <p class="eyebrow">Reference build · Board proposal</p>
+            <h1 id="case-title">One governed front door to company knowledge, with every answer traced to its source.</h1>
+            <p class="case-dek">
+              A self-hosted knowledge-mesh reference build for an approximately 300-person
+              services group: departments own their data, while a shared retrieval spine checks
+              access before any passage reaches a model.
+            </p>
+          </div>
+          <aside class="case-keyfig" aria-label="Access-control design">
+            <div class="value"><span>2</span></div>
+            <p>Access checks on every answer: at department selection and again on each passage before generation.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="case-facts" aria-label="Reference build at a glance">
+        <dl class="wrap case-facts-grid">
+          <div class="case-fact"><dt>ORGANIZATION</dt><dd>IT services &amp; engineering group, anonymized</dd></div>
+          <div class="case-fact"><dt>SIZE</dt><dd>Approximately 300 people</dd></div>
+          <div class="case-fact"><dt>REGION</dt><dd>United States and India</dd></div>
+          <div class="case-fact"><dt>ROLE</dt><dd>Office of the CAIO, architect &amp; offering lead</dd></div>
+          <div class="case-fact"><dt>STATUS</dt><dd>Reference build plus board proposal</dd></div>
+          <div class="case-fact"><dt>DEPLOYMENT</dt><dd>Not described as a production rollout</dd></div>
+        </dl>
+      </section>
+
+      <div class="wrap case-content">
+        <section class="case-section" aria-labelledby="situation-title">
+          <p class="case-section-label">01 / Situation</p>
+          <div class="case-copy">
+            <h2 id="situation-title">Company knowledge lived across many systems and people's heads.</h2>
+            <p>
+              Finding a contract term, finance rule, or deployment procedure meant searching
+              several tools or interrupting a colleague. New employees working across the
+              United States and India needed time to learn where reliable answers lived.
+            </p>
+            <p>
+              Public assistants were unsuitable for proprietary content, and uncited answers
+              made it difficult to verify what the system had used.
+            </p>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="approach-title">
+          <p class="case-section-label">02 / Approach</p>
+          <div>
+            <h2 id="approach-title">A governed path from identity to a cited answer.</h2>
+            <ol class="case-flow" aria-label="Knowledge retrieval workflow">
+              <li><strong>Identify</strong><span>Resolve user identity and groups from single sign-on.</span></li>
+              <li><strong>Plan</strong><span>Select only departments the user may access.</span></li>
+              <li><strong>Retrieve</strong><span>Fuse keyword and semantic search, then rerank.</span></li>
+              <li class="gate"><strong>Re-check</strong><span>Confirm entitlement on every passage before prompt use.</span></li>
+              <li><strong>Egress gate</strong><span>Redact personal data and block restricted content.</span></li>
+              <li><strong>Generate</strong><span>Use private models by default; apply policy to any external call.</span></li>
+              <li class="money"><strong>Answer</strong><span>Return citations, owners, and deep links to source systems.</span></li>
+            </ol>
+            <p class="case-governance">
+              <strong>Audit record:</strong> capture who asked, what was asked, which sources
+              were retrieved, the egress decision, and the model used.
+            </p>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="governance-title">
+          <p class="case-section-label">03 / Governance</p>
+          <div class="case-copy">
+            <h2 id="governance-title">Departments own their data products; the platform enforces the boundary.</h2>
+            <ul class="case-principles" aria-label="Knowledge mesh design principles">
+              <li><strong>Least-privilege onboarding</strong><span>Configuration adds a department without changing core code; owners control visibility.</span></li>
+              <li><strong>Private by default</strong><span>Self-hosted models handle proprietary content; any external wording step is policy-gated.</span></li>
+              <li><strong>No citation, no claim</strong><span>Answers include source, owning department, and a deep link.</span></li>
+              <li><strong>Quality and cost visible</strong><span>Track retrieval quality, faithfulness, latency, and cost by department.</span></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="outcomes-title">
+          <p class="case-section-label">04 / Build evidence</p>
+          <div>
+            <h2 id="outcomes-title">The reference build demonstrates configurable governance boundaries.</h2>
+            <div class="case-metrics">
+              <article class="case-metric"><div class="value">75+</div><h3>Automated tests</h3><p>Including access regression checks in the current build.</p></article>
+              <article class="case-metric"><div class="value">0</div><h3>Core-code changes to add a department</h3><p>Onboarding is driven through configuration.</p></article>
+              <article class="case-metric"><div class="value">1</div><h3>Configuration change to switch cloud</h3><p>Provider-neutral interfaces preserve governance and monitoring.</p></article>
+              <article class="case-metric"><div class="value">4</div><h3>Fundable phases</h3><p>Align, pilot, scale, and productize; evidence gates each phase.</p></article>
+            </div>
+            <p class="case-footnote">
+              These are reference-build and proposal details, not production-scale results.
+              Proposed design targets—first token under 1.5 seconds, retrieval under 300 ms
+              at p95, and 99.5% availability—remain targets, not measured service levels.
+            </p>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="principle-title">
+          <p class="case-section-label">05 / Principle</p>
+          <div class="case-callout">
+            <p id="principle-title">
+              Treat governance as the product, not as a wrapper
+              <strong>around the assistant.</strong>
+            </p>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="technical-title">
+          <p class="case-section-label">06 / Technical notes</p>
+          <div>
+            <h2 id="technical-title">Provider-neutral interfaces keep the design portable.</h2>
+            <details class="case-details">
+              <summary>View reference architecture</summary>
+              <div class="case-detail-content">
+                <div><h3>Retrieval core</h3><p>Hybrid keyword and dense retrieval with result fusion, reranking, and planning for cross-department questions.</p></div>
+                <div><h3>Models and gateway</h3><p>Route by task, data sensitivity, and cost; use private models by default and policy-gated external services where allowed.</p></div>
+                <div><h3>Ingestion and provenance</h3><p>Connectors clean and classify content, attach access rules and source lineage, and update data idempotently.</p></div>
+                <div><h3>Controls and operations</h3><p>Single sign-on, role and attribute checks, redaction, egress policy, append-only audit, monitoring, and per-department cost reporting.</p></div>
+              </div>
+            </details>
+          </div>
+        </section>
+      </div>
+
+      <section class="case-cta" aria-labelledby="case-cta-title">
+        <div class="wrap case-cta-content">
+          <div><h2 id="case-cta-title">Need useful answers without losing control of access?</h2><p>Discuss a phased knowledge-mesh pilot with named data owners and evidence gates.</p></div>
+          <a class="button" href="../index.html#contact">Discuss a knowledge challenge</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="case-footer"><div class="wrap case-footer-content"><a class="wordmark" href="../index.html#home" aria-label="VKDesignLabs home"><img src="../assets/vk-lockup.svg" alt=""></a><a href="index.html">Back to all case studies</a></div></footer>
+  </body>
+</html>

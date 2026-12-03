@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="A completed proof of concept for AI-native cockpit and over-the-air release assurance using fictional variants and synthetic vehicle signals."
+    >
+    <meta name="theme-color" content="#0E0E11">
+    <title>Cockpit &amp; OTA Release Assurance | VKDesignLabs</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+    <meta property="og:image" content="https://vkdesignlabs.com/assets/og-image.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="../assets/brand-tokens.css">
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <nav class="nav wrap" aria-label="Main navigation">
+        <a class="wordmark" href="../index.html#home" aria-label="VKDesignLabs home"><img src="../assets/vk-lockup.svg" alt=""></a>
+        <div class="nav-links">
+          <a href="../index.html#approach">Approach</a>
+          <a href="index.html" aria-current="page">Case studies</a>
+          <a href="../index.html#insights">Insights</a>
+          <a href="../index.html#about">About</a>
+        </div>
+        <a class="nav-cta" href="../index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="case-hero" aria-labelledby="case-title">
+        <div class="wrap case-hero-grid">
+          <div>
+            <p class="case-breadcrumb"><a href="index.html">CASE STUDIES</a> / MOBILITY &amp; SOFTWARE-DEFINED VEHICLES</p>
+            <p class="eyebrow">Proof of concept · Completed 2026</p>
+            <h1 id="case-title">Prove a cockpit release changed only what it was meant to—before it reaches a car.</h1>
+            <p class="case-dek">
+              An AI-assisted release-assurance loop compares old and new builds across a virtual
+              Android Automotive fleet, blocks undeclared changes, stages OTA rollout, and
+              assembles evidence for human review.
+            </p>
+          </div>
+          <aside class="case-keyfig" aria-label="Proof-of-concept test matrix">
+            <div class="value"><span>3 × 5</span></div>
+            <p>Fictional cockpit variants × drive-cycle scenarios in the completed proof of concept.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="case-facts" aria-label="Proof of concept at a glance">
+        <dl class="wrap case-facts-grid">
+          <div class="case-fact"><dt>BUILT FOR</dt><dd>Digital engineering and AI firm</dd></div>
+          <div class="case-fact"><dt>SECTOR</dt><dd>Automotive cockpit software &amp; OTA</dd></div>
+          <div class="case-fact"><dt>STATUS</dt><dd>Proof of concept completed in 2026</dd></div>
+          <div class="case-fact"><dt>ROLE</dt><dd>Architect and offering lead, Office of the CAIO</dd></div>
+          <div class="case-fact"><dt>TEST DATA</dt><dd>Fictional OEM, synthetic signals</dd></div>
+          <div class="case-fact"><dt>CLIENT DATA</dt><dd>None used in the proof of concept</dd></div>
+        </dl>
+      </section>
+
+      <div class="wrap case-content">
+        <section class="case-section" aria-labelledby="situation-title">
+          <p class="case-section-label">01 / Situation</p>
+          <div class="case-copy">
+            <h2 id="situation-title">Software updates continue after the vehicle leaves the factory.</h2>
+            <p>
+              Cockpit configurations differ by trim, display, region, and language. Physical
+              test benches and hardware-in-the-loop rigs can be scarce, while release evidence
+              is often assembled after testing rather than captured as the update moves through
+              its gates.
+            </p>
+            <p>
+              Release owners need more than a test-pass result: they need to know what changed
+              across variants, whether each difference was declared, and what happened to each
+              vehicle during a staged update.
+            </p>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="approach-title">
+          <p class="case-section-label">02 / Approach</p>
+          <div>
+            <h2 id="approach-title">One release loop, from candidate build to evidence dossier.</h2>
+            <ol class="case-flow" aria-label="Cockpit release assurance workflow">
+              <li><strong>Release</strong><span>Ingest app/config packages and declared changes.</span></li>
+              <li><strong>Tests</strong><span>AI proposes cases from release notes; engineer approves.</span></li>
+              <li><strong>Fleet drives</strong><span>Three virtual cockpit variants replay drive cycles.</span></li>
+              <li><strong>Checks &amp; diff</strong><span>Compare function, UI, visuals, and old/new behavior.</span></li>
+              <li class="gate"><strong>Release gate</strong><span>Rule-based pass or block for each variant.</span></li>
+              <li><strong>Staged OTA</strong><span>Stage rollout; installation waits for safe vehicle state.</span></li>
+              <li class="money"><strong>Dossier</strong><span>Capture evidence and a per-vehicle update ledger.</span></li>
+            </ol>
+            <p class="case-governance">
+              <strong>Equivalence is the gate:</strong> every difference must match a declared
+              change or an approved cosmetic classification. An unexplained difference blocks
+              release; AI can propose tests and triage, but does not vote on the gate.
+            </p>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="demo-title">
+          <p class="case-section-label">03 / Demonstration</p>
+          <div class="case-copy">
+            <h2 id="demo-title">A variant-specific regression shows why equivalence matters.</h2>
+            <p class="lead">
+              In a fictional scenario, shifting into reverse with a charging menu open leaves
+              the menu in focus and obscures the rear-view screen on one portrait display
+              variant.
+            </p>
+            <p>
+              The release is blocked only on that variant. Other variants pass when their
+              observed changes match the declared release notes. The issue is fixed, then the
+              equivalence report must confirm that only declared and accepted cosmetic
+              differences remain before OTA rollout begins.
+            </p>
+            <p class="case-footnote">
+              This scenario uses synthetic signals and fictional vehicle identifiers; it is a
+              proof-of-concept demonstration, not a reported production incident.
+            </p>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="outcomes-title">
+          <p class="case-section-label">04 / Build results</p>
+          <div>
+            <h2 id="outcomes-title">The completed proof of concept passed its build gates.</h2>
+            <div class="case-metrics">
+              <article class="case-metric"><div class="value">15</div><h3>Variant/scenario combinations</h3><p>Three cockpit variants × five drive-cycle scenarios.</p></article>
+              <article class="case-metric"><div class="value">≤20 min</div><h3>Measured full release run</h3><p>All 15 combinations run in parallel.</p></article>
+              <article class="case-metric"><div class="value">0</div><h3>Client data used</h3><p>Fictional OEM, vehicle identifiers, and synthetic signals only.</p></article>
+              <article class="case-metric"><div class="value">9</div><h3>Dossier sections</h3><p>Mapped as a design target to R156 evidence expectations; not a compliance certification.</p></article>
+            </div>
+            <p class="case-footnote">
+              The proof of concept demonstrated boot, signal injection, app installation, a
+              blocked release, equivalence after a fix, staged rollout, and dossier export.
+              It is not described as an OEM production deployment.
+            </p>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="principle-title">
+          <p class="case-section-label">05 / Principle</p>
+          <div class="case-callout">
+            <p id="principle-title">
+              A test suite tells you what you checked. An equivalence report tells you
+              <strong>what else changed.</strong>
+            </p>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="technical-title">
+          <p class="case-section-label">06 / Technical notes</p>
+          <div>
+            <h2 id="technical-title">Real platform interfaces; clearly labelled virtual seams.</h2>
+            <details class="case-details">
+              <summary>View proof-of-concept implementation</summary>
+              <div class="case-detail-content">
+                <div><h3>Virtual cockpit fleet</h3><p>Android Automotive OS on Google's Cuttlefish virtual device, with Vehicle HAL properties and multiple cockpit configurations.</p></div>
+                <div><h3>Drive-cycle scenarios</h3><p>Vehicle-signal time series mapped to Vehicle HAL properties and reused across variants.</p></div>
+                <div><h3>Release assurance</h3><p>Functional, visual, and UI-state comparison across old/new builds; undeclared differences block.</p></div>
+                <div><h3>OTA and evidence</h3><p>Open OTA backend, staged rollout with safe-state deferrals, append-only run records, and a per-vehicle ledger.</p></div>
+              </div>
+            </details>
+          </div>
+        </section>
+      </div>
+
+      <section class="case-cta" aria-labelledby="case-cta-title">
+        <div class="wrap case-cta-content">
+          <div><h2 id="case-cta-title">Need stronger evidence around software updates?</h2><p>Discuss assurance across variants, release gates, and OTA rollout.</p></div>
+          <a class="button" href="../index.html#contact">Discuss a release challenge</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="case-footer"><div class="wrap case-footer-content"><a class="wordmark" href="../index.html#home" aria-label="VKDesignLabs home"><img src="../assets/vk-lockup.svg" alt=""></a><a href="index.html">Back to all case studies</a></div></footer>
+  </body>
+</html>

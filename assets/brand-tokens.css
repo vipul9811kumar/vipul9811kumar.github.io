@@ -1,0 +1,15 @@
+:root{
+  --vk-ink: #0E0E11;
+  --vk-paper: #F7F7F8;
+  --vk-white: #FFFFFF;
+  --vk-slate: #5C5D68;
+  --vk-slate-light: #A4A5AF;
+  --vk-line: #E2E2E6;
+  --vk-line-dark: #2B2C33;
+  --vk-ember: #F25C2E;
+  --vk-ember-text: #B8401C;
+  --vk-ember-text-dark: #FF8560;
+  --vk-ember-soft: #FDECE5;
+  --vk-font-sans: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+  --vk-font-mono: "DM Mono", ui-monospace, monospace;
+}

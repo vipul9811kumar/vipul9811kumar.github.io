@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="A point of view for a building technologies company: operate Azure's AI security controls, then assure the physical actions AI agents take."
+    >
+    <meta name="theme-color" content="#0E0E11">
+    <title>AI Action Assurance on Azure | VKDesignLabs</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+    <meta property="og:image" content="https://vkdesignlabs.com/assets/og-image.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="../assets/brand-tokens.css">
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <nav class="nav wrap" aria-label="Main navigation">
+        <a class="wordmark" href="../index.html#home" aria-label="VKDesignLabs home"><img src="../assets/vk-lockup.svg" alt=""></a>
+        <div class="nav-links">
+          <a href="../index.html#approach">Approach</a>
+          <a href="index.html" aria-current="page">Case studies</a>
+          <a href="../index.html#insights">Insights</a>
+          <a href="../index.html#about">About</a>
+        </div>
+        <a class="nav-cta" href="../index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="case-hero" aria-labelledby="case-title">
+        <div class="wrap case-hero-grid">
+          <div>
+            <p class="case-breadcrumb"><a href="index.html">CASE STUDIES</a> / BUILDING TECHNOLOGIES &amp; AI SECURITY</p>
+            <p class="eyebrow">Point of view · Offering design</p>
+            <h1 id="case-title">Securing what an AI agent says is not the same as assuring what it does.</h1>
+            <p class="case-dek">
+              A proposed action-assurance layer for a global building-technologies company using
+              Azure AI agents: operate the native security stack, then validate the physical
+              consequences it does not control.
+            </p>
+          </div>
+          <aside class="case-keyfig" aria-label="Offering scope">
+            <div class="value"><span>3</span></div>
+            <p>
+              Hypothetical agent failure scenarios mapped to physical-action checks. They are
+              design examples, not reported client incidents.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="case-facts" aria-label="Engagement at a glance">
+        <dl class="wrap case-facts-grid">
+          <div class="case-fact"><dt>CLIENT</dt><dd>Global building-technologies company, anonymized</dd></div>
+          <div class="case-fact"><dt>SECTOR</dt><dd>Smart buildings, BMS &amp; access control</dd></div>
+          <div class="case-fact"><dt>PLATFORM</dt><dd>Microsoft Azure AI stack</dd></div>
+          <div class="case-fact"><dt>REGION</dt><dd>North America</dd></div>
+          <div class="case-fact"><dt>ROLE</dt><dd>Office of the CAIO, architect &amp; offering lead</dd></div>
+          <div class="case-fact"><dt>STATUS</dt><dd>POV presented; design-partner sprint proposed</dd></div>
+        </dl>
+      </section>
+
+      <div class="wrap case-content">
+        <section class="case-section" aria-labelledby="situation-title">
+          <p class="case-section-label">01 / Situation</p>
+          <div class="case-copy">
+            <h2 id="situation-title">AI agents were moving into building operations.</h2>
+            <p>
+              The company was standing up agents for energy optimization, access control, and
+              alarm triage. Azure's native security capabilities already covered important
+              ground across workload posture, sensitive data, identity, model safety, testing,
+              and security operations.
+            </p>
+            <p>
+              The proposal began by mapping those controls to the client's existing investment,
+              then identified the separate question of whether an agent's physical action is
+              safe for a particular building and operating context.
+            </p>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="boundary-title">
+          <p class="case-section-label">02 / Boundary</p>
+          <div class="case-copy">
+            <h2 id="boundary-title">A correct, permitted action can still be wrong for the physical system.</h2>
+            <p>
+              Model, data, and identity controls do not by themselves establish a building's
+              safe operating envelope or prove an action against live building-management
+              telemetry. The concept separated operating the native AI security stack from
+              assuring the real-world action.
+            </p>
+            <ul class="case-principles" aria-label="Proposed action-assurance checks">
+              <li><strong>Envelope assurance</strong><span>Check reachable actions against asset-specific safe operating limits.</span></li>
+              <li><strong>Adversarial-action testing</strong><span>Test tool calls and physical outcomes, not only generated text.</span></li>
+              <li><strong>Decision under load</strong><span>Replay event floods against ground-truth outcomes and concurrency.</span></li>
+              <li><strong>Continuous re-assurance</strong><span>Re-run checks after model, prompt, or policy changes.</span></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="approach-title">
+          <p class="case-section-label">03 / Approach</p>
+          <div>
+            <h2 id="approach-title">Operate the native controls; add assurance only at the physical boundary.</h2>
+            <ol class="case-flow" aria-label="Proposed engagement sequence">
+              <li><strong>Map</strong><span>Trace native controls from risk to Azure capability and operating service.</span></li>
+              <li><strong>Operate</strong><span>Enable, tune, and monitor the client's existing security stack.</span></li>
+              <li><strong>Assure</strong><span>Add action checks tied to a building's safe operating envelope.</span></li>
+              <li><strong>Prove</strong><span>Run a proposed design-partner sprint on one agent, one site, and real telemetry.</span></li>
+            </ol>
+            <p class="case-governance">
+              <strong>Proposed sprint output:</strong> an evidence-backed scorecard of which
+              agent actions remain inside the physical safe envelope and which require controls
+              or redesign. The sprint was proposed, not delivered.
+            </p>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="outcomes-title">
+          <p class="case-section-label">04 / Offering scope</p>
+          <div>
+            <h2 id="outcomes-title">A proposed service with a small, testable first step.</h2>
+            <div class="case-metrics">
+              <article class="case-metric"><div class="value">2</div><h3>Complementary service layers</h3><p>Operate native Azure controls; assure physical actions.</p></article>
+              <article class="case-metric"><div class="value">6</div><h3>Native controls mapped</h3><p>Each traced from a security need to a platform capability and service.</p></article>
+              <article class="case-metric"><div class="value">4</div><h3>Action-assurance checks</h3><p>Three scenario checks plus continuous re-assurance.</p></article>
+              <article class="case-metric"><div class="value">1 × 1</div><h3>Proposed sprint scope</h3><p>One agent at one site, using real telemetry if approved.</p></article>
+            </div>
+            <p class="case-footnote">
+              These figures describe the proposed offering and scope, not measured outcomes or
+              a deployed client system. The point of view was presented; the sprint was proposed.
+            </p>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="principle-title">
+          <p class="case-section-label">05 / Principle</p>
+          <div class="case-callout">
+            <p id="principle-title">
+              Start with what the client's platform already does well; extend it only where
+              <strong>the physical consequence begins.</strong>
+            </p>
+          </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="technical-title">
+          <p class="case-section-label">06 / Technical notes</p>
+          <div>
+            <h2 id="technical-title">The native security stack remains the foundation.</h2>
+            <details class="case-details">
+              <summary>View mapped capabilities</summary>
+              <div class="case-detail-content">
+                <div><h3>Posture and data</h3><p>Defender for Cloud AI security posture management and Microsoft Purview controls for sensitive information.</p></div>
+                <div><h3>Identity and safety</h3><p>Entra Agent ID, Content Safety, and Foundry guardrails for agent identity and model interaction.</p></div>
+                <div><h3>Evaluation and response</h3><p>Foundry evaluations and red-team testing, with detections routed into Defender XDR and Sentinel.</p></div>
+                <div><h3>Action layer</h3><p>Building envelopes, adversarial tool-call tests, decision-under-load validation, and change-triggered reassessment.</p></div>
+              </div>
+            </details>
+          </div>
+        </section>
+      </div>
+
+      <section class="case-cta" aria-labelledby="case-cta-title">
+        <div class="wrap case-cta-content">
+          <div><h2 id="case-cta-title">Assuring an agent's physical actions?</h2><p>Explore a governed path from native AI security controls to operational assurance.</p></div>
+          <a class="button" href="../index.html#contact">Discuss an AI challenge</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="case-footer"><div class="wrap case-footer-content"><a class="wordmark" href="../index.html#home" aria-label="VKDesignLabs home"><img src="../assets/vk-lockup.svg" alt=""></a><a href="index.html">Back to all case studies</a></div></footer>
+  </body>
+</html>
